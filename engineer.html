@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Engineer</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599" aria-current="page">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Engineer</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>47</td><td>Electrocute</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T8</td><td>Artillery Bot</td><td class="t">T5</td><td>Volatile Injection</td><td class="t">T0</td><td>Quick Burst</td><td class="t">T0</td><td>Bruiser Bot</td><td class="t">T0</td><td>Zap</td><td class="t">T0</td><td>Obstruct Vision</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#KpvsKp1vEvyvMv/527.528.529.616.425.426.427.595.420.410.411.422.423.412.429.617.587.433.428.581.582.583" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">Electrocute I</th><td>lvl 50</td><td>41</td><td>47</td><td>Electrocute</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T8</td><td>Artillery Bot</td><td class="t">T5</td><td>Volatile Injection</td><td class="t">T0</td><td>Quick Burst</td><td class="t">T0</td><td>Diminisher Bot</td><td class="t">T0</td><td>Energy Auger</td><td class="t">T0</td><td>Unstable Anomaly</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#KpvsvpKvMQqvMvq/527.528.529.616.425.426.427.595.420.410.411.422.423.412.429.617.587.433.581.582.583.428" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AoE</td></tr>
+<tr class="lvl"><th scope="row">Bolt Caster I</th><td>lvl 50</td><td>41</td><td>47</td><td>Bolt Caster</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T8</td><td>Artillery Bot</td><td class="t">T5</td><td>Volatile Injection</td><td class="t">T0</td><td>Quick Burst</td><td class="t">T0</td><td>Diminisher Bot</td><td class="t">T0</td><td>Energy Auger</td><td class="t">T0</td><td>Unstable Anomaly</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#MvsvpKvKpQqvMvq/527.528.529.616.425.426.427.595.420.410.411.422.423.412.617.429.587.433.428.581.582.583" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single Target</td></tr>
+<tr class="full"><th scope="row">Electrocute II</th><td>All amp/ability points</td><td>48</td><td>57</td><td>Electrocute</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T8</td><td>Artillery Bot</td><td class="t">T7</td><td>Volatile Injection</td><td class="t">T3</td><td>Quick Burst</td><td class="t">T0</td><td>Diminisher Bot</td><td class="t">T2</td><td>Energy Auger</td><td class="t">T0</td><td>Unstable Anomaly</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#Kpv7vpKvMQqgMUq/527.528.529.616.425.426.427.595.420.410.411.422.423.412.429.617.587.433.509.428.404.413.414.415.581.582.583" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AoE</td></tr>
+<tr class="full"><th scope="row">Bolt Caster II</th><td>All amp/ability points</td><td>48</td><td>57</td><td>Bolt Caster</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T8</td><td>Artillery Bot</td><td class="t">T7</td><td>Volatile Injection</td><td class="t">T3</td><td>Quick Burst</td><td class="t">T0</td><td>Diminisher Bot</td><td class="t">T2</td><td>Energy Auger</td><td class="t">T0</td><td>Unstable Anomaly</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#Mv7vpKvKpQqgMUq/527.528.529.616.425.426.427.595.420.410.411.422.423.412.429.617.587.433.509.428.404.413.414.581.582.583.415" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single Target</td></tr>
+<tr class="rmt"><th scope="row">Mortar Strike</th><td>RMT class set</td><td>48</td><td>57</td><td>Mortar Strike</td><td class="t">T8</td><td>Bio Shell</td><td class="t">T6</td><td>Artillery Bot</td><td class="t">T7</td><td>Volatile Injection</td><td class="t">T0</td><td>Quick Burst</td><td class="t">T0</td><td>Diminisher Bot</td><td class="t">T0</td><td>Energy Auger</td><td class="t">T0</td><td>Target Acquisition</td><td class="t">T7</td><td><a href="http://earlygame.net/wildstar/builder/engineer#Mv7vApK7KQqvMvq/527.528.529.425.426.427.595.420.410.411.422.423.412.429.617.433.428.404.424.616.581.582.583.413.414.603" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">You can tier down bio shell, arti bot, TA for higher IV tiers if needed</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>1 interrupt - change Diminisher to Bruiser Bot</li>
+<li>Other - drop Unstable Anomaly &gt; Energy Auger &gt; Quick burst</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>In a raid, try to sync your VI tier with other engi DPS. Higher tier buff/debuff won&#x27;t be overwritten by lower one, even when the buff/debuff has 1 second left</li>
+<li>If you feel confident with your innate, you can drop 3x Crit Sev + 1x Dash AMP for &quot;Volatile Armor&quot; AMP.</li>
+</ul>
+<h2>TANK</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="TANK builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>45</td><td>Particle Ejector</td><td class="t">T8</td><td>Ricochet</td><td class="t">T8</td><td>Hyper Wave</td><td class="t">T0</td><td>Code Red</td><td class="t">T0</td><td>Unsteady Miasma</td><td class="t">T0</td><td>Volatile Injection</td><td class="t">T0</td><td>Personal Defense Unit</td><td class="t">T1</td><td>Zap</td><td class="t">T4</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvKpMpKCyvvlK/517.518.519.522.523.524.538.539.540.542.521.526.505.531.527.528.529.425.426.427.595.532.533.534" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">TONK</th><td>lvl 50</td><td>41</td><td>45</td><td>Particle Ejector</td><td class="t">T8</td><td>Ricochet</td><td class="t">T8</td><td>Hyper Wave</td><td class="t">T0</td><td>Code Red</td><td class="t">T0</td><td>Unsteady Miasma</td><td class="t">T0</td><td>Volatile Injection</td><td class="t">T0</td><td>Personal Defense Unit</td><td class="t">T5</td><td>Shatter Impairment</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvKpMpK1vKvvsK/517.518.519.522.523.524.538.539.540.542.521.526.505.531.527.528.529.425.426.427.595.532.533" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="rowgroup" rowspan="3">MORE TONK</th><td rowspan="3">Full ability/amp points</td><td rowspan="3">48</td><td rowspan="3">57</td><td rowspan="3">Particle Ejector</td><td class="t" rowspan="3">T8</td><td rowspan="3">Ricochet</td><td class="t" rowspan="3">T8</td><td rowspan="3">Hyper Wave</td><td class="t" rowspan="3">T0</td><td rowspan="3">Code Red</td><td class="t" rowspan="3">T0</td><td rowspan="3">Unsteady Miasma</td><td class="t" rowspan="3">T0</td><td rowspan="3">Volatile Injection</td><td class="t" rowspan="3">T0</td><td rowspan="3">Personal Defense Unit</td><td class="t" rowspan="3">T8</td><td rowspan="3">Shatter Impairment</td><td class="t" rowspan="3">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvKpMpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.521.526.505.531.527.528.529.425.426.427.595.515.562.532.533.534" target="_blank" rel="noopener noreferrer">Defence</a></td><td class="n" rowspan="3">Tier down PDU if you need points.</td></tr>
+<tr class="full"><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvKpMpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.527.528.529.425.426.427.595.428.404.410.411.412.521.532.505.531.429" target="_blank" rel="noopener noreferrer">Offense</a></td></tr>
+<tr class="full"><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvKpMpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.527.528.529.425.426.427.595.428.521.505.531.404.526.515" target="_blank" rel="noopener noreferrer">Balanced</a></td></tr>
+<tr class="rmt"><th scope="rowgroup" rowspan="3">EVEN MORE TONK</th><td rowspan="3">RMT class set</td><td rowspan="3">48</td><td rowspan="3">57</td><td rowspan="3">Particle Ejector</td><td class="t" rowspan="3">T8</td><td rowspan="3">Shock Pulse</td><td class="t" rowspan="3">T0</td><td rowspan="3">Hyper Wave</td><td class="t" rowspan="3">T0</td><td rowspan="3">Code Red</td><td class="t" rowspan="3">T0</td><td rowspan="3">Unsteady Miasma</td><td class="t" rowspan="3">T8</td><td rowspan="3">Volatile Injection</td><td class="t" rowspan="3">T0</td><td rowspan="3">Personal Defense Unit</td><td class="t" rowspan="3">T8</td><td rowspan="3">Shatter Impairment</td><td class="t" rowspan="3">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKpqvpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.521.526.505.531.527.528.529.425.426.427.595.515.562.532.533.534" target="_blank" rel="noopener noreferrer">Defence</a></td><td class="n"><a href="https://youtu.be/jep5rftd6OU" target="_blank" rel="noopener noreferrer">UM8 rotation</a></td></tr>
+<tr class="rmt"><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKpqvpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.527.528.529.425.426.427.595.428.404.410.411.412.521.532.505.531.429" target="_blank" rel="noopener noreferrer">Offense</a></td><td class="n" rowspan="2">Change UM8 to CR8 if you prefer or if the fight is better for it.</td></tr>
+<tr class="rmt"><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKpqvpK1vKvvpK/517.518.519.522.523.524.538.539.540.542.527.528.529.425.426.427.595.428.521.505.531.404.526.515" target="_blank" rel="noopener noreferrer">Balanced</a></td></tr>
+<tr class="rmt"><th scope="row">I NEED THREAT DADDY</th><td>RMT class set</td><td>48</td><td>57</td><td>Particle Ejector</td><td class="t">T8</td><td>Shock Pulse</td><td class="t">T0</td><td>Hyper Wave</td><td class="t">T0</td><td>Code Red</td><td class="t">T4</td><td>Unsteady Miasma</td><td class="t">T8</td><td>Volatile Injection</td><td class="t">T0</td><td>Recursive Matrix</td><td class="t">T4</td><td>Feedback</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKpvMvpKMCqvCM/517.518.519.522.523.524.538.539.540.542.527.528.529.425.426.427.595.428.404.410.411.412.521.532.505.531.429" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Only for handicapped children</td></tr>
+<tr class="rmt"><th scope="row">Glance I</th><td>RMT class set / 100% glance chance gear</td><td>48</td><td>57</td><td>Particle Ejector</td><td class="t">T8</td><td>Ricochet</td><td class="t">T8</td><td>Hyper Wave</td><td class="t">T0</td><td>Code Red</td><td class="t">T0</td><td>Unsteady Miasma</td><td class="t">T0</td><td>Volatile Injection</td><td class="t">T0</td><td>Personal Defense Unit</td><td class="t">T0</td><td>Feedback</td><td class="t">T8</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvppMpKrvvvK/517.518.519.522.523.524.538.539.540.521.526.505.531.527.528.529.425.426.427.595.516.428.603.599" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">The &quot;take as little damage as possible with close to 0 self heal and slight threat issues&quot; build</td></tr>
+<tr class="rmt"><th scope="row">Glance II</th><td>RMT class set / 100% glance chance gear</td><td>48</td><td>57</td><td>Particle Ejector</td><td class="t">T8</td><td>Shock Pulse</td><td class="t">T0</td><td>Hyper Wave</td><td class="t">T0</td><td>Code Red</td><td class="t">T4</td><td>Unsteady Miasma</td><td class="t">T0</td><td>Volatile Injection</td><td class="t">T0</td><td>Personal Defense Unit</td><td class="t">T4</td><td>Feedback</td><td class="t">T8</td><td><a href="http://earlygame.net/wildstar/builder/engineer#QKvKvpMvpKrvCCK/517.518.519.522.523.524.538.539.540.521.526.505.531.527.528.529.425.426.427.595.516.428.603.599" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">More flexibility with ability points</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Shatter Impairment &gt; Personal Defense Unit &gt; Hyper Wave/Code Red</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>These builds are just EXAMPLES of what you should spec for, but engineer tanks are REALLY flexible when it comes to spending ability points.</li>
+<li>A vast majority of the time you should run PE8, HW0, CR0-8, UM0-8, VI0-8 + RIC/DM/SP0-8 but the tiers of those and two remaining slots should be adjusted to the encounter aswell as the amp setup.</li>
+<li>Swap out crit mitigation amps for deflect if you have too much of it.</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599" aria-current="page">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Slinger</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c" aria-current="page">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Slinger</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="ga"></i>GA class set</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Charged Missiles</th><td>lvl 50</td><td>41</td><td>45</td><td>Quick Draw</td><td class="t">T8</td><td>Charged Shot</td><td class="t">T5</td><td>Flame Burst</td><td class="t">T0</td><td>Arcane Missiles</td><td class="t">T8</td><td>Assassinate</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#ps1vvKpQvKvvr/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.278.220.221.222.265.179.180" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">First learn charged shot</td></tr>
+<tr class="lvl"><th scope="row">Ignited Missiles</th><td>lvl 50</td><td>41</td><td>45</td><td>Quick Draw</td><td class="t">T0</td><td>Ignite</td><td class="t">T8</td><td>Flame Burst</td><td class="t">T5</td><td>Arcane Missiles</td><td class="t">T8</td><td>Assassinate</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#vKpqsvKpQvKvvr/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.278.220.221.222.265.179.180" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Then learn ignite</td></tr>
+<tr class="full"><th scope="row">CHARGED IGNITED MISSILES</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Quick Draw</td><td class="t">T0</td><td>Charged Shot</td><td class="t">T8</td><td>Flame Burst</td><td class="t">T0</td><td>Arcane Missiles</td><td class="t">T8</td><td>Assassinate</td><td class="t">T0</td><td>Ignite</td><td class="t">T8</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#vppqvvKpQvMvr/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.179.180.278.264.279.220.221.222.265" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Then do both</td></tr>
+<tr class="ga"><th scope="row">True Shot</th><td>GA class set</td><td>48</td><td>57</td><td>Rapid Fire</td><td class="t">T8</td><td>Charged Shot</td><td class="t">T8</td><td>Flame Burst</td><td class="t">T0</td><td>True Shot</td><td class="t">T8</td><td>Assassinate</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#KpqpvvpKQvKvvr/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.179.180.278.264.279.220.221.222.265" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Long range</td></tr>
+<tr class="ga"><th scope="row">Potato</th><td>GA class set</td><td>48</td><td>57</td><td>Rapid Fire</td><td class="t">T8</td><td>Charged Shot</td><td class="t">T8</td><td>Flame Burst</td><td class="t">T8</td><td>Spatial Shift</td><td class="t">T0</td><td>Assassinate</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#KpqppvMQvKvvqvM/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.179.180.278.264.279.220.221.222.265" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For potatoes</td></tr>
+<tr class="ga"><th scope="row">Arcane Missiles</th><td>GA class set</td><td>48</td><td>57</td><td>Rapid Fire</td><td class="t">T4</td><td>Charged Shot</td><td class="t">T8</td><td>Flame Burst</td><td class="t">T0</td><td>Arcane Missiles</td><td class="t">T8</td><td>Assassinate</td><td class="t">T0</td><td>Ignite</td><td class="t">T4</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger#KpCMCvvKpQvMvr/193.194.195.282.283.284.182.183.184.203.316.201.196.172.175.176.177.179.180.278.264.279.220.221.222.265" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Raid debuff. Drop T4 ignite and get T8 RF + voild slip if you prefer.</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Void slip / Gate / Arcane Shock (whichever you don&#x27;t need)</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>The AMP setup when you get the RMT set is: drop 3x arp + locked and loaded + str/csev and get Critical Surge + Power Surge</li>
+<li>You can use the Affinity ability in any dps utility slot for an off GCD small dps increase.</li>
+</ul>
+<h2>HEAL</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="HEAL builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>45</td><td>Vitality Burst</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T1</td><td>Void Pact</td><td class="t">T8</td><td>Purify</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T4</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QMpKlyvKvvvCpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">Vitality Salve</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Vitality Burst</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T8</td><td>Void Pact</td><td class="t">T8</td><td>Regenerative Pulse</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QMpKpqvKvKvvKvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For spread AOE dmg, with lots of dmg &quot;ticks&quot;</td></tr>
+<tr class="full"><th scope="row">Vitality Spring</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Vitality Burst</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T4</td><td>Void Pact</td><td class="t">T8</td><td>Regenerative Pulse</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Voidspring</td><td class="t">T4</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QMpKCMCvKvKvMvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For stacked encounters.</td></tr>
+<tr class="full"><th scope="row">Sustain</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Vitality Burst</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T0</td><td>Void Pact</td><td class="t">T8</td><td>Regenerative Pulse</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Sustain</td><td class="t">T8</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QMpKvqvpvKvMvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For spread AOE dmg with &quot;burst&quot; damage taken</td></tr>
+<tr class="full"><th scope="row">Burst ST heal</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Vitality Burst</td><td class="t">T8</td><td>Regenerative Pulse</td><td class="t">T8</td><td>Void Pact</td><td class="t">T4</td><td>Astral Infusion</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Voidspring</td><td class="t">T4</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QMpvqCpKvKvMvCq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For Gloomclaw / Lattice for example.</td></tr>
+<tr class="rmt"><th scope="row">Dual Fire</th><td>RMT class set</td><td>48</td><td>57</td><td>Dual Fire</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T8</td><td>Void Pact</td><td class="t">T8</td><td>Astral Infusion</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Arcane Shock</td><td class="t">T0</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#Qqvpp1vKvvKvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For spread AOE dmg</td></tr>
+<tr class="rmt"><th scope="row">Void Fire</th><td>RMT class set</td><td>48</td><td>57</td><td>Dual Fire</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T4</td><td>Void Pact</td><td class="t">T8</td><td>Astral Infusion</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Voidspring</td><td class="t">T4</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QqvCpKCMvKvMvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For stacked encounters.</td></tr>
+<tr class="rmt"><th scope="row">Sustained Fire</th><td>RMT class set</td><td>48</td><td>57</td><td>Dual Fire</td><td class="t">T8</td><td>Healing Salve</td><td class="t">T0</td><td>Void Pact</td><td class="t">T8</td><td>Astral Infusion</td><td class="t">T0</td><td>Gather Focus</td><td class="t">T0</td><td>Gate</td><td class="t">T0</td><td>Sustain</td><td class="t">T8</td><td>Void Slip</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/spellslinger?r=true#QqvvpqpvKvMvpq/175.176.177.499.223.224.225.959.960.961.231.220.221.222.265.198.254.247.248.249.312.313.260.227.232" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For spread AOE dmg with &quot;burst&quot; damage taken</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Void slip / Gate / Arcane Shock (whichever you don&#x27;t need)</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Grab T4 Gather Focus (tier down salve) if the fight has no rest points.</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c" aria-current="page">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

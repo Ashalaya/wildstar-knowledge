@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Warrior</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999" aria-current="page">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Warrior</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="ga"></i>GA class set</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col" colspan=2>Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Starter Dungeon</th><td>lvl 50</td><td>41</td><td>47</td><td>Rampage</td><td class="t">T8</td><td>Whirlwind</td><td class="t">T8</td><td>Savage Strike</td><td class="t">T0</td><td>Relentless Strikes</td><td class="t">T5</td><td>Tremor</td><td class="t">T0</td><td>Breaching Strikes</td><td class="t">T0</td><td>Kick</td><td class="t">T0</td><td>Grapple</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#spKvKpMvvQvMvr/35.36.37.45.30.40.13.39.95.96.97.16.17.18.19.102.23.24.25.27.28.29.132.133" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2"></td></tr>
+<tr class="lvl"><th scope="row">Whirlwind I</th><td>lvl 50</td><td>41</td><td>47</td><td>Rampage</td><td class="t">T8</td><td>Whirlwind</td><td class="t">T8</td><td>Augmented Blade</td><td class="t">T0</td><td>Relentless Strikes</td><td class="t">T5</td><td>Tremor</td><td class="t">T0</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#spvvKpvKvvQQ/35.36.37.45.30.40.13.39.95.96.97.16.17.18.19.102.23.24.25.27.28.29.132.133" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2"></td></tr>
+<tr class="lvl"><th scope="row">Power Link I</th><td>lvl 50</td><td>41</td><td>47</td><td>Rampage</td><td class="t">T8</td><td>Power Link</td><td class="t">T8</td><td>Smackdown</td><td class="t">T0</td><td>Relentless Strikes</td><td class="t">T5</td><td>Tremor</td><td class="t">T0</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#spvvqvvvQrpq/35.36.37.30.95.96.97.16.17.18.102.23.24.25.27.28.29.39.40.13.151.91.98" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Raid buff</td></tr>
+<tr class="full"><th scope="row">Whirlwind II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Rampage</td><td class="t">T8</td><td>Whirlwind</td><td class="t">T8</td><td>Augmented Blade</td><td class="t">T8</td><td>Relentless Strikes</td><td class="t">T0</td><td>Tremor</td><td class="t">T0</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#vpvvKppKvvQQ/35.36.37.45.30.40.13.39.95.96.97.16.17.18.19.102.23.24.25.27.28.29.113.118" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2"></td></tr>
+<tr class="full"><th scope="row">Power Link II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Rampage</td><td class="t">T8</td><td>Power Link</td><td class="t">T8</td><td>Smackdown</td><td class="t">T0</td><td>Relentless Strikes</td><td class="t">T8</td><td>Tremor</td><td class="t">T0</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#ppvvqvvvQrpq/35.36.37.30.95.96.97.16.17.18.19.102.23.24.25.27.28.29.39.40.13.151.91.98.113" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Raid buff</td></tr>
+<tr class="full"><th scope="row">Power Link III</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Rampage</td><td class="t">T8</td><td>Power Link</td><td class="t">T8</td><td>Smackdown</td><td class="t">T4</td><td>Relentless Strikes</td><td class="t">T0</td><td>Tremor</td><td class="t">T4</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#vpvvqCCvQrpq/35.36.37.30.95.96.97.16.17.18.19.102.23.24.25.27.28.29.39.40.13.151.91.98.113" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Use only if you are able to keep power link up with T0 relentless</td></tr>
+<tr class="rmt"><th scope="row">Smackdown</th><td>RMT class set</td><td>48</td><td>57</td><td>Rampage</td><td class="t">T8</td><td>Smackdown</td><td class="t">T8</td><td>Augmented Blade</td><td class="t">T0</td><td>Relentless Strikes</td><td class="t">T0</td><td>Tremor</td><td class="t">T8</td><td>Breaching Strikes</td><td class="t">T0</td><td>Savage Strike</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#vpvvMvppvQQ/35.36.37.45.30.40.13.39.95.96.97.16.17.18.19.102.23.24.25.27.28.29.113.118" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2"></td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Leap &gt; Savage Strike</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Power Link is one of the most important raid buffs. Make sure to focus on good uptime on it first and then worry about your personal dps !</li>
+</ul>
+<h2>TANK</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="TANK builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col" colspan=2>Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>47</td><td>Menacing Strike</td><td class="t">T8</td><td>Bolstering Strike</td><td class="t">T8</td><td>Jolt</td><td class="t">T4</td><td>Polarity Field</td><td class="t">T1</td><td>Atomic Surge</td><td class="t">T0</td><td>Plasma Blast</td><td class="t">T0</td><td>Kick</td><td class="t">T0</td><td>Grapple</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpCMlpKvMvvKvr/95.96.97.58.59.60.72.126.127.128.56.73.158.164.66.52.53.16.54.62.163" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2"></td></tr>
+<tr class="full"><th scope="rowgroup" rowspan="2">Jolt</th><td rowspan="2">Full ability/amp points</td><td rowspan="2">48</td><td rowspan="2">57</td><td rowspan="2">Menacing Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Bolstering Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Jolt</td><td class="t" rowspan="2">T8</td><td rowspan="2">Polarity Field</td><td class="t" rowspan="2">T0</td><td rowspan="2">Atomic Surge</td><td class="t" rowspan="2">T0</td><td rowspan="2">Plasma Blast</td><td class="t" rowspan="2">T0</td><td rowspan="2">Defense Grid</td><td class="t" rowspan="2">T0</td><td rowspan="2">Bum Rush</td><td class="t" rowspan="2">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QppMvpKvvKKvyvM/95.96.97.58.59.60.72.126.127.128.56.73.158.164.66.16.71.17.23.24.25.21.45.18.952.52.953.53" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Threat</td></tr>
+<tr class="full"><td><a href="http://earlygame.net/wildstar/builder/warrior#QppMvpKvvKKvyvM/95.96.97.58.59.60.72.126.127.128.56.73.158.164.66.16.71.17.18.62.163.952.55" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Mitigation</td></tr>
+<tr class="full"><th scope="row">Polarity Field</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Menacing Strike</td><td class="t">T8</td><td>Bolstering Strike</td><td class="t">T8</td><td>Plasma Wall</td><td class="t">T0</td><td>Polarity Field</td><td class="t">T8</td><td>Atomic Surge</td><td class="t">T0</td><td>Plasma Blast</td><td class="t">T0</td><td>Defense Grid</td><td class="t">T0</td><td>Bum Rush</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpKvppMvvKKvyvM/126.127.128.56.73.158.164.71.16.17.95.96.58.59.60.62.72.163.55.18.19" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">For tanking 5+ adds.</td></tr>
+<tr class="full"><th scope="row">Robomination kicker</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Menacing Strike</td><td class="t">T4</td><td>Flashbang</td><td class="t">T0</td><td>Kick</td><td class="t">T8</td><td>Power Link</td><td class="t">T8</td><td>Grapple</td><td class="t">T4</td><td>Plasma Blast</td><td class="t">T0</td><td>Defense Grid</td><td class="t">T0</td><td>Leap</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#MvnCEpvvCMpvM/95.96.97.109.91.98.126.127.128.56.73.158.164.66.71.58.59.60.72.16.17.18.952.953.954.23.24" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">From the God himself, as a gift to all Robomination progressing guilds. Don&#x27;t forget disabler in gloves.</td></tr>
+<tr class="full"><th scope="row">Augmentors kicker</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Menacing Strike</td><td class="t">T8</td><td>Bolstering Strike</td><td class="t">T0</td><td>Kick</td><td class="t">T8</td><td>Emergency Reserves</td><td class="t">T0</td><td>Bum Rush</td><td class="t">T0</td><td>Sentinel</td><td class="t">T0</td><td>Defense Grid</td><td class="t">T4</td><td>Plasma Wall</td><td class="t">T4</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpKCMvMvKpqvvKCM/138.139.140.103.126.127.128.50.73.55.164.66.58.59.60.71.62.72.163.95.96.97.952" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">For Augmentors hard mode to solo interrupt laser</td></tr>
+<tr class="ga"><th scope="rowgroup" rowspan="2">Shield Burst</th><td rowspan="2">GA class set</td><td rowspan="2">48</td><td rowspan="2">57</td><td rowspan="2">Menacing Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Bolstering Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Jolt</td><td class="t" rowspan="2">T4</td><td rowspan="2">Polarity Field</td><td class="t" rowspan="2">T0</td><td rowspan="2">Atomic Surge</td><td class="t" rowspan="2">T0</td><td rowspan="2">Plasma Blast</td><td class="t" rowspan="2">T0</td><td rowspan="2">Shield Burst</td><td class="t" rowspan="2">T4</td><td rowspan="2">Bum Rush</td><td class="t" rowspan="2">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpCMvpKvvCKvw/95.96.97.58.59.60.72.126.127.128.56.73.158.164.66.16.71.17.23.24.25.21.45.18.952.953.52.53" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Threat</td><td class="n" rowspan="2">To free up an extra utility slot jump back to the Jolt build</td></tr>
+<tr class="ga"><td><a href="http://earlygame.net/wildstar/builder/warrior#QpCMvpKvvCKvw/95.96.97.58.59.60.72.126.127.128.56.73.158.164.66.16.71.17.18.62.163.55.952" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Mitigation</td></tr>
+<tr class="rmt"><th scope="row">Powerlink</th><td>RMT class set</td><td>48</td><td>57</td><td>Menacing Strike</td><td class="t">T8</td><td>Atomic Spear</td><td class="t">T8</td><td>Jolt</td><td class="t">T0</td><td>Polarity Field</td><td class="t">T0</td><td>Atomic Surge</td><td class="t">T0</td><td>Plasma Blast</td><td class="t">T0</td><td>Power Link</td><td class="t">T8</td><td>Bum Rush</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpvKpvMvvKKv1pq/95.96.97.109.91.98.126.127.128.56.73.158.164.66.71.58.59.60.72.16.17.18.952.953.954.23.24" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Cuts into your threat quite a lot</td></tr>
+<tr class="rmt"><th scope="rowgroup" rowspan="2">Atomic Spear</th><td rowspan="2">RMT class set</td><td rowspan="2">48</td><td rowspan="2">57</td><td rowspan="2">Menacing Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Bolstering Strike</td><td class="t" rowspan="2">T8</td><td rowspan="2">Jolt</td><td class="t" rowspan="2">T0</td><td rowspan="2">Polarity Field</td><td class="t" rowspan="2">T0</td><td rowspan="2">Atomic Surge</td><td class="t" rowspan="2">T0</td><td rowspan="2">Plasma Blast</td><td class="t" rowspan="2">T0</td><td rowspan="2">Atomic Spear</td><td class="t" rowspan="2">T8</td><td rowspan="2">Bum Rush</td><td class="t" rowspan="2">T0</td><td><a href="http://earlygame.net/wildstar/builder/warrior#QpvKpvpKvvKKvw/126.127.128.56.73.158.164.66.71.16.95.58.59.60.72.23.24.25.45.21.13.96.17" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Threat</td></tr>
+<tr class="rmt"><td><a href="http://earlygame.net/wildstar/builder/warrior#QpvKpvpKvvKKvw/126.127.128.56.73.158.164.71.16.17.95.96.58.59.60.62.72.163.55.18.66.952.97" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n" colspan="2">Mitigation</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Defense Grid / Bum Rush / Polarity Field T0 / Jolt T0 (whichever you don&#x27;t need)</li>
+<li>Tier down Jolt / Atomic Spear if you need ability points (for t8 plasma blast / defense grid for example)</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Ability tiers go fully into threat. AMPs are used to shift towards more threat or more mitigation.</li>
+<li>With the RMT set Atomic Spear will be far better than shield burst. Making you able to drop the GA set down to 4/8.</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999" aria-current="page">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

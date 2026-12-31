@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar Primal Matrix</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf" aria-current="page">Primal Matrix</a></li></ul></nav>
+<main class="text">
+<h1>WildStar Primal Matrix</h1>
+<h2>Violets</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Primal Matrix"><table class="matrix"><thead><tr><th scope="col">Class</th><th scope="col">Role</th><th scope="col">Priority</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="2" style="background:#ffe599">ENGINEER</th><td style="color:#7a00cc;font-weight:bold">TANK</td><td>Bad tanks: T4 Black Hole, Glance tanks: 61 amps -&gt; Extra T4 ability -&gt; max amps, Good tanks: Extra T4 ability -&gt; max amps</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>51 ABs (t8 TA, T4 BS) -&gt; 62 amps -&gt; max ABs -&gt; max amps</td></tr>
+<tr><th scope="rowgroup" rowspan="2" style="background:#9fc5e8">ESPER</th><td style="color:#38761d;font-weight:bold">HEAL</td><td>Extra T4 ability -&gt; max amps</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>T4 Locus -&gt; Extra T4 ability -&gt; max amps</td></tr>
+<tr><th scope="rowgroup" rowspan="2" style="background:#b6d7a8">MEDIC</th><td style="color:#38761d;font-weight:bold">HEAL</td><td>Extra T4 ability -&gt; max amps</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>60 amps -&gt; max ABs -&gt; max amps OR T8 Nerve Induction -&gt; Extra T4 ability -&gt; max amps (for the NI build)</td></tr>
+<tr><th scope="rowgroup" rowspan="2" style="background:#f9cb9c">SLINGER</th><td style="color:#38761d;font-weight:bold">HEAL</td><td>T8 Sigil -&gt; Extra T4 ability -&gt; max amps</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>Amps -&gt; Extra T4 ability</td></tr>
+<tr><th scope="rowgroup" rowspan="2" style="background:#b4a7d6">STALKER</th><td style="color:#7a00cc;font-weight:bold">TANK</td><td>3 ABs -&gt; max amps -&gt; max ABs</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>62 amps -&gt; Extra T4 ability -&gt; max amps</td></tr>
+<tr><th scope="rowgroup" rowspan="2" style="background:#ea9999">WARRIOR</th><td style="color:#7a00cc;font-weight:bold">TANK</td><td>T8 Rive (replace bolstering) -&gt; Extra T4 ability -&gt; Amps</td></tr>
+<tr><td style="color:#cc0000;font-weight:bold">DPS</td><td>T0 Atomic Slash (replace relentless) --&gt; T8 Atomic Slash --&gt; Extra T4 ability --&gt; Amps</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf" aria-current="page">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

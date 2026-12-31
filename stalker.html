@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Stalker</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6" aria-current="page">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Stalker</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="ds"></i>DS class set</li><li><i class="ga"></i>GA class set</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>47</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T5</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Stagger</td><td class="t">T0</td><td>Collapse</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vpvqpKsKQv1vMvK/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.855" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">Impale</th><td>lvl 50</td><td>41</td><td>47</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T5</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vpvqpKsKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.855" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single target</td></tr>
+<tr class="lvl"><th scope="row">Neutralize</th><td>lvl 50</td><td>41</td><td>47</td><td>Neutralize</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T5</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vKvMppKsKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.855" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="lvl"><th scope="row">Bloodthirst</th><td>lvl 50</td><td>41</td><td>47</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T5</td><td>Clone</td><td class="t">T0</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T8</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vpvqsKvKQyvpvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.788.881.880.870.772.855.900.939" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Raid buff</td></tr>
+<tr class="full"><th scope="row">Impale</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T8</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vpvqpKpKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.798.855.900" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single target</td></tr>
+<tr class="full"><th scope="row">Neutralize</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Neutralize</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T8</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vKvMppKpKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.798.855.900" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="full"><th scope="row">Bloodthirst</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T0</td><td>Shred</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T8</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#vpvqpKvKQyvpvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.788.881.880.870.772.855.900.939.800.871.872.774.775" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Raid buff</td></tr>
+<tr class="ga"><th scope="row">Impale</th><td>GA class set</td><td>48</td><td>57</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T8</td><td>Cripple</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#KpvKvKpKpKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.798.855.900" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single target</td></tr>
+<tr class="ga"><th scope="row">Neutralize</th><td>GA class set</td><td>48</td><td>57</td><td>Neutralize</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T8</td><td>Cripple</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Pounce</td><td class="t">T0</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#MvKvppKpKQqvKvKvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.800.788.881.880.870.772.798.855.900" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="ga"><th scope="row">Bloodthirst</th><td>GA class set</td><td>48</td><td>57</td><td>Impale</td><td class="t">T8</td><td>Punish</td><td class="t">T8</td><td>Clone</td><td class="t">T0</td><td>Cripple</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td>Tactical Retreat</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T8</td><td>Preparation</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#KpvKvKpKvKQyvpvM/782.770.783.771.784.839.937.946.947.948.793.794.795.865.788.881.880.870.772.855.900.939.800.871.872.774.775" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Raid buff</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Clone T0 &gt; Pounce &gt; Preparation &gt; Tactical Retreat &gt; Cripple</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Swap &quot;stealth mastery&quot; to &quot;follow up&quot; in Hybrid A/S amps if you are able to use it in your rotation</li>
+<li>Try to have a different action set if you drop clone</li>
+<li>Remember to run razor disk if there is no RMT class set stalker tank OR esper with storm</li>
+</ul>
+<h2>TANK</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="TANK builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>47</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T5</td><td>Steadfast</td><td class="t">T4</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Stagger</td><td class="t">T0</td><td>Collapse</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QyvpvCKvKCqsKvK/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">TONK</th><td>lvl 50</td><td>41</td><td>47</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T5</td><td>Steadfast</td><td class="t">T4</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Punish</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QqvKvpvCKMCvMsq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">Defence I</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T8</td><td>Steadfast</td><td class="t">T4</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Punish</td><td class="t">T0</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QqvKvpvCKMCvMpq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">Threat I</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T0</td><td>Bloodthirst</td><td class="t">T8</td><td>Steadfast</td><td class="t">T0</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T0</td><td>Nano Virus</td><td class="t">T8</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QqpKvpvvKMvvMpq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="ds"><th scope="row">Defence II</th><td>DS class set</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T2</td><td>Bloodthirst</td><td class="t">T3</td><td>Steadfast</td><td class="t">T7</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Nano Virus</td><td class="t">T4</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QqCKgpv7KMCvMUq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">The threat variant for DS set is same as &quot;Threat I&quot;</td></tr>
+<tr class="rmt"><th scope="row">Defence III</th><td>RMT class set</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T3</td><td>Bloodthirst</td><td class="t">T3</td><td>Razor Disk</td><td class="t">T2</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Nano Virus</td><td class="t">T8</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QMgpKUpvMMCvMUq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="rmt"><th scope="row">Defence IV</th><td>RMT class set</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T0</td><td>Amplification Spike</td><td class="t">T0</td><td>Razor Disk</td><td class="t">T0</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T4</td><td>Nano Virus</td><td class="t">T8</td><td>Steadfast</td><td class="t">T4</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QMvpvvpvCKMCn/946.947.948.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805.938.831.830" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">The selfish walking fortress.Different amp setup.</td></tr>
+<tr class="rmt"><th scope="row">Threat II</th><td>RMT class set</td><td>48</td><td>57</td><td>Frenzy</td><td class="t">T8</td><td>Decimate</td><td class="t">T2</td><td>Bloodthirst</td><td class="t">T3</td><td>Razor Disk</td><td class="t">T7</td><td>Razor Storm</td><td class="t">T0</td><td>Reaver</td><td class="t">T0</td><td>Nano Virus</td><td class="t">T8</td><td>Analyze Weakness</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/stalker#QM7pKgpvMMvvMUq/946.947.948.855.900.939.819.820.821.810.804.943.944.945.827.793.794.795.881.865.880.822.844.845.846.805" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Tier down NV/FR for T8 disk if you prefer.</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Analyze Weakness &gt; Steadfast / Decimate / Reaver &gt; Bloodthirst</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>If you have to drop BT enlighten another stalker that he has to run it.</li>
+<li>T3 BT with DS set requires you to actually hit stuff. If you are not able to do that due to the nature of the fight you can consider tiering it up for better uptime.</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6" aria-current="page">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

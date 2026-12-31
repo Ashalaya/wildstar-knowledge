@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Medic</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8" aria-current="page">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Medic</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="ds"></i>DS class set</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>45</td><td>Quantum Cascade</td><td class="t">T8</td><td>Collider</td><td class="t">T0</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T0</td><td>Discharge</td><td class="t">T8</td><td>Annihilation</td><td class="t">T5</td><td>Paralytic Surge</td><td class="t">T0</td><td>Magnetic Lockdown</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#pMvKpvsvKQvrvM/640.641.642.619.620.625.636.928.648.650.626.627.628.720.721.722.643.734.718.712.621" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="lvl"><th scope="row">Gamma Rays I</th><td>lvl 50</td><td>41</td><td>45</td><td>Gamma Rays</td><td class="t">T8</td><td>Collider</td><td class="t">T8</td><td>Fissure</td><td class="t">T4</td><td>Atomize</td><td class="t">T1</td><td>Discharge</td><td class="t">T0</td><td>Empowering probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#vpKCMpKlKQKv1vKvK/640.641.642.619.620.621.928.648.650.626.627.628.730.728.720.721.722.732.734.718" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single target</td></tr>
+<tr class="lvl"><th scope="row">Quantum Cascade I</th><td>lvl 50</td><td>41</td><td>45</td><td>Quantum Cascade</td><td class="t">T8</td><td>Collider</td><td class="t">T0</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T0</td><td>Discharge</td><td class="t">T8</td><td>Annihilation</td><td class="t">T5</td><td>Empowering Probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#pMvKpvsvKQrvKvK/640.641.642.619.620.625.636.928.648.650.626.627.628.720.721.722.643.734.718.712.621" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="full"><th scope="row">Gamma Rays II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Gamma Rays</td><td class="t">T8</td><td>Collider</td><td class="t">T8</td><td>Fissure</td><td class="t">T4</td><td>Atomize</td><td class="t">T4</td><td>Discharge</td><td class="t">T0</td><td>Empowering probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#vpKCMpKCKQKv1vKvK/640.641.642.619.620.621.625.636.928.648.650.718.626.627.628.730.728.720.721.722.732.734.735.736" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single target</td></tr>
+<tr class="full"><th scope="row">Quantum Cascade II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Quantum Cascade</td><td class="t">T8</td><td>Collider</td><td class="t">T0</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T0</td><td>Discharge</td><td class="t">T8</td><td>Annihilation</td><td class="t">T8</td><td>Empowering Probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#pMvKpvpvKQrvKvK/640.641.642.619.620.621.625.636.928.648.650.626.627.628.637.638.639.728.720.721.722.643.734.735.718.712.736.738" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="ds"><th scope="row">Gamma Rays III</th><td>50%+ mhit + 4/8 DS set</td><td>48</td><td>57</td><td>Gamma Rays</td><td class="t">T8</td><td>Collider</td><td class="t">T8</td><td>Fissure</td><td class="t">T4</td><td>Atomize</td><td class="t">T4</td><td>Triage</td><td class="t">T0</td><td>Empowering probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#KpKCMpKCK1vyKv1vKvK/640.641.642.619.620.621.625.636.928.648.650.718.626.627.628.730.728.720.721.722.732.734.735.736" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single/AOEish</td></tr>
+<tr class="ds"><th scope="row">Quantum Cascade III</th><td>50%+ mhit + 4/8 DS set</td><td>48</td><td>57</td><td>Quantum Cascade</td><td class="t">T8</td><td>Collider</td><td class="t">T0</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T4</td><td>Discharge</td><td class="t">T4</td><td>Annihilation</td><td class="t">T8</td><td>Empowering Probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#CMvKpvpCKQrvKvK/640.641.642.619.620.621.625.636.928.648.650.626.627.628.637.638.639.728.720.721.722.643.734.735.718.712.736.738" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+<tr class="rmt"><th scope="row">Gamma Rays + Dev Probes</th><td>RMT class set</td><td>48</td><td>57</td><td>Gamma Rays</td><td class="t">T8</td><td>Collider</td><td class="t">T4</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T4</td><td>Triage</td><td class="t">T0</td><td>Devastator Probes</td><td class="t">T8</td><td>Empowering Probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builds/73749-GR_RMT#KpKvpKCKCK1vyvnvK/640.641.642.636.928.625.718.648.650.734.735.736.619.620.621.626.627.628.728.730.727.637.638.720.721.722" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single/AOEish</td></tr>
+<tr class="rmt"><th scope="row">Quantum Cascade + Dev Probes</th><td>RMT class set</td><td>48</td><td>57</td><td>Quantum Cascade</td><td class="t">T8</td><td>Collider</td><td class="t">T0</td><td>Fissure</td><td class="t">T0</td><td>Atomize</td><td class="t">T4</td><td>Discharge</td><td class="t">T4</td><td>Devastator Probes</td><td class="t">T8</td><td>Empowering Probes</td><td class="t">T0</td><td>Calm</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builds/73750-QC_RMT" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">AOE</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Urgency &gt; Calm &gt; Empowering probes</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Empowering Probes is the most commonly misused raid buff in the game.</li>
+<li>Best ways to use them are: 1) Medic healer with T8 &gt; 2) Two dps medics run T0 in a set rotation &gt; 3) One pre RMT, DS set dps medic running T3 (use collider T7)</li>
+</ul>
+<h2>HPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="HPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>45</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Flash</td><td class="t">T5</td><td>Shield Surge</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Paralytic Surge</td><td class="t">T0</td><td>Magnetic Lockdown</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpMpKsKvvKvqvMvM/672.673.674.667.678.930.675.651.652.965.653.966.967.626.627.628.720.721.722.962.963.964.765.932.727.637.638.639" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">Flash I</th><td>lvl 50</td><td>41</td><td>45</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Flash</td><td class="t">T5</td><td>Shield Surge</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T0</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpMpKsKvvKKvMvKvq/672.673.674.667.678.675.651.652.653.930.965.966.967.962.963.964.765.720.721.722.626.627.628.727.637.932.638.639" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">Empowering Probes</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Flash</td><td class="t">T0</td><td>Shield Surge</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T8</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpMpKvKvvKKvMvKpq/672.673.674.930.667.678.675.626.627.628.728.727.962.963.964.765.720.721.722.681.965.966.967.651.652.653.637.638.639.932" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Standard raid setup pre RMT</td></tr>
+<tr class="full"><th scope="row">Reju Probes</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Flash</td><td class="t">T0</td><td>Field Probes</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T8</td><td>Dual Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpKvpKvKvM1vKpMv/672.673.674.930.667.678.675.626.627.628.728.727.962.963.964.765.720.721.722.681.965.966.967.651.652.653.637.638.639.932" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For tightly stacked raid healing.</td></tr>
+<tr class="full"><th scope="row">Flash II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Flash</td><td class="t">T8</td><td>Shield Surge</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T0</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpMpKpKvvKKvMvKvq/672.673.674.667.678.930.675.932.965.966.967.651.652.653.626.627.628.728.727.637.638.639.962.963.964.765.720.721.722.681" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">If you&#x27;re REEEAAAALLLYY struggling with spread aoe raid healing</td></tr>
+<tr class="full"><th scope="row">Crisis Wave</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T0</td><td>Crisis Wave</td><td class="t">T8</td><td>Field Probes</td><td class="t">T8</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T0</td><td>Dual Shock</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QppvvqvM1vKvMp/672.673.674.667.678.930.675.932.965.966.967.651.652.653.626.627.628.728.727.637.638.639.962.963.964.765.720.721.722.681" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For Gloomclaw / Lattice for example.</td></tr>
+<tr class="rmt"><th scope="row">Barrier</th><td>RMT class set</td><td>48</td><td>57</td><td>Emission</td><td class="t">T8</td><td>Mending Probes</td><td class="t">T8</td><td>Barrier</td><td class="t">T0</td><td>Shield Surge</td><td class="t">T0</td><td>Rejuvenator</td><td class="t">T0</td><td>Recharge</td><td class="t">T0</td><td>Empowering Probes</td><td class="t">T8</td><td>Urgency</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/medic#QpKvpMvvMKvMvKpq/672.673.674.930.667.678.675.626.627.628.728.727.962.963.964.765.720.721.722.681.965.966.967.651.652.653.637.638.639.932" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Barrier is a highly situational spell. Don&#x27;t use it if the encounter isn&#x27;t suited for it.</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Urgency &gt; Empowering probes T0 &gt; Flash / Rejuvenator / Recharge / Dual Shock (whichever you don&#x27;t need)</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Your base build is T8 emission, T8 mending, T8 emp, everything else should be adjusted for the encounter (flash, shield surge, rejuvenator, recharge, field probes, urgency, dual shock, barrier, antidote, triage, extricate, quantum cascade, DAINJREFIER)</li>
+<li>If you have focus issues you can try using QC as an actuator dump for the T4 emission proc.</li>
+<li>Empowering Probes is the most commonly misused raid buff in the game.</li>
+<li>Best ways to use them are: 1) Medic healer with T8 &gt; 2) Two dps medics run T0 in a set rotation &gt; 3) One pre RMT, DS set dps medic running T3 (use collider T7)</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8" aria-current="page">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>

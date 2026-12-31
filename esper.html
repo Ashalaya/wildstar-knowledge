@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar PvE builds: Esper</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8" aria-current="page">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+<main>
+<h1>WildStar level 50 PvE builds: Esper</h1>
+<p class="sub">Last update: 2017-05-24. T0–T8 is the tier of the ability on its left. AMP links open earlygame.net.</p>
+<ul class="key"><li><i class="lvl"></i>Level 50</li><li><i class="full"></i>Full ability/AMP points</li><li><i class="ds"></i>DS class set</li><li><i class="ga"></i>GA class set</li><li><i class="rmt"></i>RMT class set</li></ul>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="DPS builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>45</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Telekinetic Storm</td><td class="t">T8</td><td>Haunt</td><td class="t">T5</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Crush</td><td class="t">T0</td><td>Incapacitate</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#pKvKpMsvvQvyvq/377.378.975.440.443.942.345.346.347.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">Storm I</th><td>lvl 50</td><td>41</td><td>45</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Telekinetic Storm</td><td class="t">T8</td><td>Haunt</td><td class="t">T5</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#pKvKpMsvvQMvMv1/377.378.975.440.443.942.345.346.347.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single Target</td></tr>
+<tr class="lvl"><th scope="row">Mind Burst I</th><td>lvl 50</td><td>41</td><td>45</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Mind Burst</td><td class="t">T8</td><td>Haunt</td><td class="t">T5</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#ppv1svvQMvMv1/377.378.975.440.443.942.345.346.347.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Long range cleave / burst</td></tr>
+<tr class="full"><th scope="row">Storm II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Telekinetic Storm</td><td class="t">T8</td><td>Haunt</td><td class="t">T8</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#pKvKpMpvvQMvMv1/377.378.975.440.443.942.345.346.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339.450.464.330.347" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Single Target</td></tr>
+<tr class="full"><th scope="row">Mind Burst</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Mind Burst</td><td class="t">T8</td><td>Haunt</td><td class="t">T8</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#ppv1pvvQMvMv1/377.378.975.440.443.942.345.346.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339.450.464.330.347" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Long range cleave / burst</td></tr>
+<tr class="ds"><th scope="row">Blade dance</th><td>DS class set</td><td>48</td><td>57</td><td>Blade Dance</td><td class="t">T8</td><td>Illusionary Blades</td><td class="t">T8</td><td>Haunt</td><td class="t">T8</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td>Spectral Swarm</td><td class="t">T0</td><td>Psychic Frenzy</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#MvpKpvpvvQMvn/377.378.975.440.345.346.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339.450.330.347.971.972.973.343.379.976.380" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="rmt"><th scope="row">Mind Burst</th><td>RMT class set</td><td>48</td><td>57</td><td>Telekinetic Strike</td><td class="t">T8</td><td>Mind Burst</td><td class="t">T8</td><td>Haunt</td><td class="t">T0</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T8</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#ppp1vvvQMvMv1/377.378.975.440.443.942.345.346.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339.450.464.330.347" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="rmt"><th scope="row">Mind Frenzy</th><td>RMT class set</td><td>48</td><td>57</td><td>Psychic Frenzy</td><td class="t">T0</td><td>Mind Burst</td><td class="t">T8</td><td>Haunt</td><td class="t">T8</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T8</td><td>Spectral Swarm</td><td class="t">T0</td><td>Fixation</td><td class="t">T0</td><td>Restraint</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#KppqvpvvQMvMv1/377.378.975.440.443.942.345.346.334.335.336.326.340.940.333.327.328.329.451.466.467.468.338.339.450.464.330.347" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Higher dps but close range.</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Restraint &gt; Fixation</li>
+<li>If you need more interrupts tier down haunt/cb to T4 and take T4 crush</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>Telekinetic Storm is a really important debuff in raids, before using Blade Dance or Mind Burst make sure to communicate with other espers/stalkers do they have storm/disk.</li>
+<li>The end game &quot;meta&quot; is stalker tanks with RMT sets run razor disk which enables esper dps to run (greatly improved by their RMT set) Mind Burst.</li>
+<li>If you need to run pyrokinetic flame T4 used it instead of haunt and take concentrated blade T4 aswell (normaly an esper healer runs PK)</li>
+</ul>
+<h2>HEAL</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="HEAL builds"><table class="builds"><thead><tr><th scope="col">Build</th><th scope="col">Requirements</th><th scope="col">Ability points</th><th scope="col">Amp points</th><th scope="colgroup" colspan="2">Slot 1</th><th scope="colgroup" colspan="2">Slot 2</th><th scope="colgroup" colspan="2">Slot 3</th><th scope="colgroup" colspan="2">Slot 4</th><th scope="colgroup" colspan="2">Slot 5</th><th scope="colgroup" colspan="2">Slot 6</th><th scope="colgroup" colspan="2">Slot 7</th><th scope="colgroup" colspan="2">Slot 8</th><th scope="col">AMPs</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr class="lvl"><th scope="row">Dungeon Starter</th><td>lvl 50</td><td>41</td><td>47</td><td>Soothe</td><td class="t">T7</td><td>Reverie</td><td class="t">T7</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T3</td><td>Meditate</td><td class="t">T0</td><td>Crush</td><td class="t">T0</td><td>Incapacitate</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#QKU7K7MCMvqvCvq/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="lvl"><th scope="row">Sootherie I</th><td>lvl 50</td><td>41</td><td>47</td><td>Soothe</td><td class="t">T5</td><td>Reverie</td><td class="t">T8</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T0</td><td>Meditate</td><td class="t">T0</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#MvrvKvpKsMCM1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">Sootherie II</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Soothe</td><td class="t">T8</td><td>Reverie</td><td class="t">T8</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T0</td><td>Meditate</td><td class="t">T0</td><td>Reap</td><td class="t">T0</td><td>Concentrated Blade</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#MvrvKvpKpMCM1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976.442.379.356.357.358" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n"></td></tr>
+<tr class="full"><th scope="row">MoB / Banner</th><td>Full ability/amp points</td><td>48</td><td>57</td><td>Mind Over Body</td><td class="t">T8</td><td>Mending Banner</td><td class="t">T8</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T0</td><td>Bolster</td><td class="t">T4</td><td>Meditate</td><td class="t">T0</td><td>Crush</td><td class="t">T0</td><td>Fade Out</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#QpCqpKCMvqvvMvK/377.378.975.440.365.366.367.372.373.327.328.329.450.451.338.339.976.442.356.357.358.443.942.376.355.375" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For Gloomclaw / Lattice for example. Grab T4 Fixation if you have focus issues. Different amp setup !</td></tr>
+<tr class="ga"><th scope="row">Warden</th><td>GA class set</td><td>48</td><td>57</td><td>Soothe</td><td class="t">T4</td><td>Reverie</td><td class="t">T4</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T0</td><td>Meditate</td><td class="t">T0</td><td>Warden</td><td class="t">T8</td><td>Mental Boon</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#QKvCKCMCvp1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976.442.379.356.357.358" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For at least moderately stacked raid when taking AOE dmg.</td></tr>
+<tr class="ga"><th scope="row">Sootherie III</th><td>GA class set</td><td>48</td><td>57</td><td>Soothe</td><td class="t">T8</td><td>Reverie</td><td class="t">T8</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T0</td><td>Meditate</td><td class="t">T0</td><td>Reap</td><td class="t">T0</td><td>Mental Boon</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#EvKvpKpMCvK1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976.442.379.356.357.358" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">For spread AOE dmg.</td></tr>
+<tr class="ga"><th scope="row">Boon</th><td>GA class set</td><td>48</td><td>57</td><td>Soothe</td><td class="t">T7</td><td>Reverie</td><td class="t">T7</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T0</td><td>Meditate</td><td class="t">T0</td><td>Reap</td><td class="t">T0</td><td>Mental Boon</td><td class="t">T6</td><td><a href="http://earlygame.net/wildstar/builder/esper#EvKv7K7MCAK1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976.442.379.356.357.358" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">The &quot;fuck other healers&quot; build.</td></tr>
+<tr class="ds"><th scope="row">Bolster</th><td>DS class set</td><td>48</td><td>57</td><td>Soothe</td><td class="t">T4</td><td>Reverie</td><td class="t">T4</td><td>Pyrokinetic Flame</td><td class="t">T4</td><td>Fixation</td><td class="t">T4</td><td>Bolster</td><td class="t">T8</td><td>Meditate</td><td class="t">T0</td><td>Phantasmal Armor</td><td class="t">T0</td><td>Mental Boon</td><td class="t">T0</td><td><a href="http://earlygame.net/wildstar/builder/esper#QKpCvCMCvK1vC1/377.378.975.440.388.942.365.366.367.372.373.374.361.368.375.327.328.329.450.451.338.339.976.442.379.356.357.358" target="_blank" rel="noopener noreferrer">Link</a></td><td class="n">Good for single target healing over time with moderate AOE heal.</td></tr>
+</tbody></table></div>
+<h3>Utility</h3>
+<ul class="notes">
+<li>Drop Concentrated Blade &gt; Reap &gt; Meditate</li>
+</ul>
+<h3>Other</h3>
+<ul class="notes">
+<li>You are able to use the builds with &quot;GA class set&quot; and &quot;DS class set&quot; requirements without the class sets since they only IMPROVE some abilities.</li>
+</ul>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8" aria-current="page">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li></ul></nav>
+</body>
+</html>
