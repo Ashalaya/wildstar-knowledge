@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Redmoon Terror loot tables</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b" aria-current="page">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main>
+<h1>Redmoon Terror loot tables</h1>
+<p class="sub">What each boss drops. Scroll sideways for the later bosses.</p>
+<div class="wrap" tabindex="0" role="region" aria-label="Loot by boss"><table class="bis loot"><thead><tr><th scope="col">Slot</th><th scope="col">Role</th><th scope="col">Minibosses</th><th scope="col">Swabbie Ski&#x27;li</th><th scope="col">The Robomination</th><th scope="col">Redmoon Engineers</th><th scope="col">Mordechai Redmoon</th><th scope="col">Star-Eater the Voracious</th><th scope="col">Mutiny Minibosses</th><th scope="col">Navigation Core</th><th scope="col">Minibosses - Post-Starmap</th><th scope="col">Laveka the Dark-Hearted</th></tr></thead><tbody>
+<tr class="b"><th scope="row" colspan="2">Triploons per kill</th><td class="c">1</td><td class="c">5</td><td class="c">5</td><td class="c">5</td><td class="c">10</td><td class="c">5</td><td class="c">1</td><td class="c">5</td><td class="c">1</td><td class="c">20</td></tr>
+<tr class="b"><th scope="row" colspan="2">Reputation per kill</th><td class="c">50</td><td class="c">250</td><td class="c">250</td><td class="c">250</td><td class="c">500</td><td class="c">250</td><td class="c">50</td><td class="c">250</td><td class="c">50</td><td class="c">1000</td></tr>
+<tr class="b"><th scope="row" colspan="2">Cumulative Triploons</th><td class="c"></td><td class="c">6</td><td class="c">11</td><td class="c">18</td><td class="c">28 / 34</td><td class="c">33 / 39</td><td class="c">34 / 40</td><td class="c">39 / 45</td><td class="c">43 / 49</td><td class="c">63 / 69</td></tr>
+<tr class="b"><th scope="row" colspan="2">Cumulative reputation</th><td class="c"></td><td class="c">300</td><td class="c">550</td><td class="c">900</td><td class="c">1400 / 1700</td><td class="c">1650 / 1950</td><td class="c">1700 / 2000</td><td class="c">1950 / 2250</td><td class="c">2150 / 2450</td><td class="c">3150 / 3450</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Tokens</th><th></th><td></td><td>Hands</td><td>Hands</td><td>Chest</td><td>Chest</td><td>Head</td><td></td><td>Head</td><td></td><td>Upgrade tokens (2)</td></tr>
+<tr><th></th><td></td><td>Feet</td><td>Feet</td><td>Legs</td><td>Legs</td><td>Shoulders</td><td></td><td>Shoulders</td><td></td><td>Dark-Hearted Relic [Any token]</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Heavy</th><th scope="row">Assault</th><td></td><td>(Head) Swabbie&#x27;s Brain Bucket</td><td>(Hands) Crusty Compactors</td><td>(Feet) Rocket Jumpers</td><td>(Chest) Bullet-Laden Vest</td><td>(Legs) Bladed Bottoms</td><td></td><td>(Shoulders) Solar Windguards</td><td></td><td>Weapon</td></tr>
+<tr><th scope="row">Tank</th><td></td><td>(Chest) Scrubbing Bubblevest</td><td>(Feet) Decomposing Treads</td><td>(Hands) Revved Up Gauntlets</td><td>(Shoulders) Tattooed Guard</td><td>(Head) Plated Noseguards</td><td></td><td>(Legs) Legguards of Critical Mass</td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Medium</th><th scope="row">Assault</th><td></td><td>(Shoulders) Shoulder Shredders</td><td>(Feet) Noxious Stompers</td><td>(Hands) Overdrivers</td><td>(Legs) Voodoo Covers</td><td>(Head) Splitting Headguard</td><td></td><td>(Chest) Gravity Shell</td><td></td><td>Weapon</td></tr>
+<tr><th scope="row">Heal</th><td></td><td>(Feet) Putrid Pouncers</td><td>(Chest) Soiled Surcoat</td><td>(Shoulders) Juiced-Up Shouldergear</td><td>(Hands) Shredded Mitts</td><td>(Legs) Tentacled Trousers</td><td></td><td>(Head) Singularity Crown</td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td></td><td>(Hands) Sparking Gauntlets</td><td>(Head) Vile Casque</td><td>(Chest) Supercharged Shell</td><td>(Feet) Skeletal Stompers</td><td>(Shoulders) Blood-Soaked Wrap</td><td></td><td>(Legs) Sub-Atomic Straights</td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="2">Light</th><th scope="row">Assault</th><td></td><td>(Hands) Noxious Nabbers</td><td>(Legs) Incinerated Legwraps</td><td>(Head) Primed Cover</td><td>(Feet) Gaunt Walkers</td><td>(Shoulders) Decomposing Shoulder Guards</td><td></td><td>(Chest) Burning Wrap</td><td></td><td>Weapon</td></tr>
+<tr><th scope="row">Heal</th><td></td><td>(Legs) Catwalkers</td><td>(Hands) Discharged Gloves</td><td>(Feet) Greasy Galoshes</td><td>(Chest) Terrifying Topper</td><td>(Chest) Ribbed Cage</td><td></td><td>(Shoulders) Planetary Guards</td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Weapon Attachment</th><th scope="row">Assault</th><td>Ish&#x27;amel&#x27;s Frizlet Spike</td><td></td><td>Spooky Pirate&#x27;s Bane</td><td></td><td></td><td></td><td>Ish&#x27;amel&#x27;s Frizlet Spike</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Heal</th><td>Coxswain&#x27;s Belaying Pin</td><td></td><td></td><td>Laveka&#x27;s Necronizer</td><td></td><td></td><td>Coxswain&#x27;s Belaying Pin</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td>Cannoneer&#x27;s Exciter</td><td>Redmoon&#x27;s Accelerator</td><td></td><td></td><td></td><td></td><td>Cannoneer&#x27;s Exciter</td><td></td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Support System</th><th scope="row">Assault</th><td>Captain Redmoon&#x27;s Log</td><td>Gotrut Distillation Rig</td><td></td><td></td><td></td><td></td><td>Captain Redmoon&#x27;s Log</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Heal</th><td>Surgeon&#x27;s Quadcorder</td><td></td><td></td><td></td><td>Survy Detector v9001</td><td></td><td>Surgeon&#x27;s Quadcorder</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td>Holoparrot Voice Data</td><td></td><td>Booty Triangulator</td><td></td><td></td><td></td><td>Holoparrot Voice Data</td><td></td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Implant</th><th scope="row">Assault</th><td>Alacrity Cipher</td><td></td><td>Pinpoint Agonizer</td><td></td><td></td><td></td><td>Alacrity Cipher</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Heal</th><td>Deadstar Blood Limiter</td><td>Anatomical Supplement Chip</td><td></td><td></td><td></td><td></td><td>Deadstar Blood Limiter</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td>Cerebral Grog Processor</td><td></td><td></td><td>Nerve Desensitizer</td><td></td><td></td><td>Cerebral Grog Processor</td><td></td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Shield</th><th scope="row">Assault</th><td>Frontline Bulwark</td><td></td><td></td><td></td><td>Frontline Bulwark</td><td></td><td>Three-Sixty 0G Aegis</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Heal</th><td>Hit Predictability Matrix</td><td></td><td></td><td>Hit Predictability Matrix</td><td></td><td></td><td>Medix Safety Shield</td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td>Timber Shivering Barrier</td><td>Timber Shivering Barrier</td><td></td><td></td><td></td><td></td><td>Personal Hull Enhancer</td><td></td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="3">Gadget</th><th scope="row">Assault</th><td></td><td></td><td></td><td>Overclocked Bilgepump</td><td>Emergency Re-Breather</td><td>Emergency Re-Breather</td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Heal</th><td></td><td></td><td>Grimvoid Scanplate</td><td></td><td></td><td></td><td></td><td>Placebo Injector Mk73</td><td></td><td></td></tr>
+<tr><th scope="row">Tank</th><td></td><td></td><td></td><td></td><td>Enhanced Cocktail Mixer</td><td></td><td></td><td>Jury-Rigged Threat Analyzer</td><td></td><td></td></tr>
+<tr><th scope="rowgroup" rowspan="1">Runes</th><th></th><td>Risen Set Focus - Minor (2)</td><td>Risen Set Focus - Major (2)</td><td>Risen Set Focus - Major (2)</td><td>Risen Set Focus - Major (2)</td><td>Risen Class Focus - Minor (2)</td><td>Risen Set Focus - Major (2)</td><td>Risen Set Focus - Minor (2)</td><td>Risen Set Focus - Major (2)</td><td>Risen Set Focus - Minor (2)</td><td>Risen Class Focus - Major (2)</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Misc.</th><th scope="row">Decor</th><td>Metal Sigil, DJ Station, Voracious Blossom</td><td>Square Door</td><td>Loading Arm</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Toy</th><td></td><td>Swabbie&#x27;s Scrubbin&#x27; Soap</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Pet</th><td></td><td></td><td></td><td></td><td>Mordechai&#x27;s Hand</td><td></td><td></td><td></td><td></td><td>Corsair Cranium (Gold)</td></tr>
+</tbody></table></div>
+<h2>Minibosses</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Minibosses"><table class="bis"><thead><tr><th scope="col">When</th><th scope="col">Miniboss</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Pre-Shredder</th><td>Chief Warden Lockjaw</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Pre-Engineers</th><td>Assistant Technician Skooty</td></tr>
+<tr><td>Chief Engine Scrubber Thrag</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Level 1</th><td>Cropper Gho&#x27;Deke</td></tr>
+<tr><td>Mixmaster Kino</td></tr>
+<tr><td>Fry-Cook Yagar</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Level 2</th><td>Bilgebreath</td></tr>
+<tr><td>Lootwatcher Korgh</td></tr>
+<tr><td>Rackmaster Antru</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Level 3</th><td>Munitions Specialist Luk&#x27;ki</td></tr>
+<tr><td>Torpedo Technician Dud&#x27;li</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Pre-Laveka</th><td>Bonedoctor Muburu</td></tr>
+<tr><td>Headshrinker W&#x27;gasa</td></tr>
+<tr><td>Untombed Horror</td></tr>
+<tr><td>Tiny</td></tr>
+</tbody></table></div>
+<h2>Mutiny minibosses</h2>
+<ul class="notes">
+<li>Ensign Tibargh</li>
+<li>Lieutenant La&#x27;fet</li>
+<li>Navigator Luco</li>
+<li>Commander Be&#x27;ket</li>
+</ul>
+<h2>Rune vendor</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Rune vendor"><table class="bis"><thead><tr><th scope="col">Rune</th><th scope="col">Cost</th><th scope="col">Reputation needed</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Risen Focus Minor</th><td>5 Triploons</td><td>Liked (2000)</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Risen Focus Major</th><td>15 Triploons</td><td>Popular (8000)</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Risen Class Minor</th><td>10 Triploons</td><td>Accepted (4000)</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Risen Class Major</th><td>30 Triploons</td><td>Esteemed (16000)</td></tr>
+</tbody></table></div>
+<h2>Redmoon Insignia upgrades</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Insignia upgrades"><table class="bis"><thead><tr><th scope="col">Upgrade</th><th scope="col">Item level</th><th scope="col">Assault Power</th><th scope="col">Support Power</th><th scope="col">Health</th><th scope="col">To upgrade further</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Redmoon Insignia (0/4)</th><td class="c">130</td><td class="c">708</td><td class="c">708</td><td class="c">1274</td><td>Collect 50 Cursed Booty</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Redmoon Insignia (1/4)</th><td class="c">133</td><td class="c">721</td><td class="c">721</td><td class="c">1298</td><td>Kill Laveka the Dark-Hearted</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Redmoon Insignia (2/4)</th><td class="c">136</td><td class="c">734</td><td class="c">734</td><td class="c">1321</td><td>Become beloved with the Bloodied</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Redmoon Insignia (3/4)</th><td class="c">140</td><td class="c">752</td><td class="c">752</td><td class="c">1353</td><td>Kill Laveka the Dark-Hearted in Hard Mode</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Redmoon Insignia (4/4)</th><td class="c">150</td><td class="c">761</td><td class="c">761</td><td class="c">1370</td><td>Fully upgraded</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b" aria-current="page">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

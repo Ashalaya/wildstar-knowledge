@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS lists</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1" aria-current="page">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>WildStar BiS lists</h1>
+<p class="sub">Best-in-slot gear and where to get it. Lists dated 2017-06-08, last update 2018-02-17.</p>
+<h2>How to use these lists</h2>
+<ul class="notes">
+<li>Looking for what to run? Start with <a href="bis-where-to-farm.html">Where to farm</a>.</li>
+<li>Looking for one slot? Open the page for your armor type or for Prime weapons, accessories, or shields and gadgets.</li>
+<li>Prime gear is shown at item level 80, the current server limit. Redmoon Terror drops are shown at 135 and vendor gear at 130.</li>
+<li>Stats are calculated, so they can be off by 1 or 2 points.</li>
+</ul>
+<h2>Redmoon Terror</h2>
+<ul class="notes">
+<li><a href="bis-loot-tables.html">Redmoon loot tables</a>: what each boss drops, minibosses, runes and Insignia upgrades</li>
+<li><a href="bis-light-assault.html">Light Assault</a></li>
+<li><a href="bis-light-heal.html">Light Heal</a></li>
+<li><a href="bis-medium-assault.html">Medium Assault</a></li>
+<li><a href="bis-medium-heal.html">Medium Heal</a></li>
+<li><a href="bis-medium-tank.html">Medium Tank</a></li>
+<li><a href="bis-heavy-tank.html">Heavy Tank</a></li>
+<li><a href="bis-heavy-assault.html">Heavy Assault</a></li>
+</ul>
+<h2>Prime gear</h2>
+<ul class="notes">
+<li><a href="bis-where-to-farm.html">Where to farm</a>: every Prime item, grouped by dungeon or expedition</li>
+<li><a href="bis-prime-weapons.html">Prime Weapons</a></li>
+<li><a href="bis-prime-light.html">Prime Light</a></li>
+<li><a href="bis-prime-medium.html">Prime Medium</a></li>
+<li><a href="bis-prime-heavy.html">Prime Heavy</a></li>
+<li><a href="bis-prime-accessories.html">Prime Accessories</a></li>
+<li><a href="bis-prime-shields-and-gadgets.html">Prime Shields and Gadgets</a></li>
+<li><a href="bis-prime-augmentors.html">Prime Augmentors</a></li>
+</ul>
+<h2>Credits</h2>
+<p>From the Primal Matrix BiS Lists (TFP). Its contact is Sciomachist Zeta (Entity).</p>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1" aria-current="page">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

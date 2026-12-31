@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Prime Shields and Gadgets</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf" aria-current="page">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>Prime Shields and Gadgets</h1>
+<p class="sub">[xx] and [yy] stand for values that depend on the item level; the original never filled them in.</p>
+<h2>Shields</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Shields"><table class="bis"><thead><tr><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th><th scope="col">Effect</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Chua Tighty-Whitey Deflector</th><td>Infestation</td><td>Shield-Mit 62.5%, Shield-Reboot 5.13s, Shield-Regen 15%</td><td class="d">Protective Discharge:
+When your shields are destroyed, restore [xx] health to yourself and allies within 10m. Cannot occur again until your shields have been restored to 100%, and can only occur every 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Personal Protective Firewall</th><td>Rage Logic</td><td>Shield-Mit 25%, Shield-Reboot 5.13s, Shield-Regen 20%</td><td class="d">Acute Mending:
+While above 75% Shield gain [xx] Intensity Rating.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Batty Bulwark Projector</th><td>Space Madness</td><td>Shield-Mit 81.25%, Shield-Reboot 10s, Shield-Regen 15%</td><td class="d">Protective Coating:
+When your shields are destroyed, gain a Stalwart for 5s.
+
+Stalwart:
+Increase Glance Chance Rating by [xx].
+
+Can only occur every 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Invulnotronic Defense Field</th><td>Protogames Academy</td><td>Shield-Mit 62.5%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Volatile Discharge:
+When your shields are destroyed, deal [xx] technology damage to enemies within 10m. Cannot occur again until your shields have been restored to 100%, and can only occur every 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Deflector of the Overseer</th><td>Stormtalon&#x27;s Lair</td><td>Shield-Mit 62.5%, Shield-Reboot 5.13s, Shield-Regen 15%</td><td class="d">Transistor:
+When you land a direct heal while at 100% shields, drain [xx] shield and grant a [yy] absorb to the target for 5s.
+
+Can only occur every 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Antithesis of the Corpsemaker</th><td>Ruins of Kel Voreth</td><td>Shield-Mit 25%, Shield-Reboot 5.13s, Shield-Regen 20%</td><td class="d">Amplified Augmentation:
+On dealing a Multi-Hit or Critical damage while you are above 50% shields, gain an Empower.
+
+Empower:
+Increases your Assault Power Rating by [xx] for 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Ablative Energy Heat Shield</th><td>Ruins of Kel Voreth</td><td>Shield-Mit 25%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Energy Siphon:
+Your direct damage attacks have a 20% chance to deal [xx] technology damage to the target and heal your shields for the same amount.
+
+Can only occur every 1s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Darkwitch Barrier</th><td>Ruins of Kel Voreth</td><td>Shield-Mit 62.5%, Shield-Reboot 5.13s, Shield-Regen 15%</td><td class="d">Energized Restoration:
+When you land a direct heal on a target below 50% shields while you are above 50% shields, drain [xx] shield and restore [yy] shield to the target.
+
+Can only occur every 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Scabbo&#x27;s Shield-Cage</th><td>Skullcano</td><td>Shield-Mit 25%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Supercharged:
+When you deal direct damage while at 100% shields, drain [xx] shield and deal an additional [yy] technology damage to the target.
+
+Can only occur every 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Deadringer&#x27;s Interdictor</th><td>Sanctuary of the Swordmaiden</td><td>Shield-Mit 25%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Reserve Capacitor:
+While below 30% Focus, and above 5% shield, drain 5% shield and restore 0 focus.
+
+Can only occur every 8s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Immolation Grid</th><td>Sanctuary of the Swordmaiden</td><td>Shield-Mit 62.5%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Energized Destruction:
+Gain an Empower based on your Shields.
+
+Empower:
+Increases Critical Hit Rating by...
+Shields 0%-24% - [xx]
+Shields 25%-49% - [xx]
+Shields 50%-74% - [xx]
+Shields 75%-100% - [xx]</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Impact Disruptor A-21</th><td>Coldblood Citadel</td><td>Shield-Mit 81.25%, Shield-Reboot 2.69s, Shield-Regen 15%</td><td class="d">Emergency Barrier:
+When your shields are destroyed, grants a [xx] absorb.
+
+Can only trigger once every 10s.</td></tr>
+</tbody></table></div>
+<h2>Gadgets</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Gadgets"><table class="bis"><thead><tr><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Effect</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Etheric Disturbance Detector</th><td>Evil from the Ether</td><td class="d">Use: Dangerous Games
+Your direct hits trigger Snake Eyes. Can only occur once every 1s.
+
+Snake Eyes:
+Deal [xx] physical damage to the target. Critical hits deal 300% damage.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Contagion Co-Processor</th><td>Evil from the Ether</td><td class="d">Use: Mind Palace
+Reduce Focus costs by 10% and increase Focus Recovery Rating by [xx] for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">DIY Insanity Detector</th><td>Space Madness</td><td class="d">Use: Adrenaline Rush
+Applies 5 stacks of Adrenaline Rush, increasing Vigor Rating by [xx] per stack.
+
+Lose 1 stack every 2s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Probability Alternator</th><td>Gauntlet</td><td class="d">Use: Adaptive Ferocity
+Above 75% health: Increase Vigor Rating by [xx] for 10s.
+
+Below 75% health: Increase Lifesteal Rating by [xx] for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Invulnotronic Inventotron</th><td>Protogames Academy</td><td class="d">Use: Uplift
+Increases Support Rating by [xx] for 10s and causes your next heal to have a 100% chance to critically hit.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Windblown Savatron</th><td>Stormtalon&#x27;s Lair</td><td class="d">Use: Savagery
+Increase Assault Rating by [xx] by 10s and your next attack has a 100% chance to be a Critical Hit.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Stormtalon&#x27;s Isoscelator</th><td>Stormtalon&#x27;s Lair</td><td class="d">Use: Guiding Light
+Restore [xx] health to yourself and up to 4 party members within 10m every 1s for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Gurka&#x27;s Acid Applicator</th><td>Ruins of Kel Voreth</td><td class="d">Use: Dissolve
+Increase Armor Pierce Rating by [xx] for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Chains of the Bound</th><td>Ruins of Kel Voreth</td><td class="d">Use: Marked for Death
+Mark your target for death for 10s. Your direct Multi-Hits against marked targets will trigger Deathmark.
+
+Deathmark:
+Deal [xx] physical damage to 5 foes within 6m of the target. Can only trigger once every 1s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Slavemaster&#x27;s Hourglass</th><td>Ruins of Kel Voreth</td><td class="d">Use: Mental Recovery
+Increase Focus Recovery Rating by [xx] for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Telekinetic Forge Pincers</th><td>Ruins of Kel Voreth</td><td class="d">Use: Buffer
+Restore [xx] shield every 1s for 5s to yourself and 4 allies within 10m.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Tugga&#x27;s Stew Thermometer</th><td>Skullcano</td><td class="d">Use: Beneficence
+Restore [xx] health to yourself and up to 20 party members within 20m every 1s for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Thundering Insulator</th><td>Skullcano</td><td class="d">Use: Brace for Impact
+Grant [xx] absorb to yourself to yourself and up to 20 party members within 20m for 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Scabbo&#x27;s Wishbone</th><td>Skullcano</td><td class="d">Use: Adaptive Focus
+Above 75% Focus: Increases Intensity Rating by [xx] for 10s.
+
+Below 75% Focus: Increases Critical Chance Rating by [xx] for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Darkspeaker&#x27;s Handbook</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Press the Point
+Applies a new stack of Press the Point every 1s up to 10 stacks.
+
+Press the Point:
+Increases Critical Hit Rating by [xx] per stack for 4s.
+
+Item has been fixed ~11/8/17</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Deathbringer&#x27;s Extender</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Push the Limit
+Applies a new stack of Push the Limit every 1s up to 10 stacks.
+
+Push the Limit:
+Increases Intensity Rating by [xx] per stack for 4s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Hammerfist&#x27;s Moldy Fulcrum</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Icebound Barrier
+Grants [xx] absorb for 5s.
+
+While the absorb shield is active all damage taken is reduced by 10%.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Life-Caller&#x27;s Death-Widget</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Aggression
+Increases Critical Hit Rating and Critical Severity Rating by [xx] for 10s.
+
+Your direct damage Critical Hits have a 50% chance to reduce the cooldown of Aggression by 1s. Can only occur every 1s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Life-Caller&#x27;s Crushing Appliance</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Unbreakable
+Grants [xx] Absorb and 1 Interrupt Armor for 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Life-Weaver&#x27;s War Drum</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Deadly Tempo
+Increase Multi-Hit Chance Rating and Multi-Hit Severity Raiting by [xx] for 10s.
+
+Your direct damage Multi-Hits have a 25% chance to reduce the cooldown of Deadly Tempo by 1s. Can only occur every 1s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Life-Weaver&#x27;s Multitool</th><td>Sanctuary of the Swordmaiden</td><td class="d">Use: Minimize Weakness
+Increase the lower of your Deflect Rating or Glance Chance Rating by [xx] for 12s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Carbonated Corevalve</th><td>Ultimate Protogames</td><td class="d">Use: Echo Chamber
+Applies a new stack of Echo Chamber every 1s up to 10 stacks.
+
+Echo Chamber:
+Increases Multi-Hit Rating by [xx] per stack for 4s.</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf" aria-current="page">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

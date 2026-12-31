@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Prime Accessories</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf" aria-current="page">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>Prime Accessories</h1>
+<p class="sub">Stats at item level 80, the current server limit. The original marks this tab as work in progress. 5 entries that only had a placeholder name and no location are left out. Locations in brackets are written that way in the original, which doesn’t say why.</p>
+<h2>DPS</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Accessories DPS"><table class="bis"><thead><tr><th scope="col">Slot</th><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="8">Weapon Attachment</th><td class="i">Protostar&#x27;s Staple Applicator</td><td>Ultimate Protogames</td><td>Crit-Sev 200, Crit 401, Vigor 200</td></tr>
+<tr><td class="i">Contaminated Serration</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 321, Multi-Hit 160, Crit 321</td></tr>
+<tr><td class="i">Polygrip of the Overseer</td><td>Stormtalon&#x27;s Lair</td><td>Multi-Hit 160, Crit-Sev 321, Vigor 321</td></tr>
+<tr><td class="i">CoGS Guidance System</td><td>(Deep Space Exploration)</td><td>Strikethrough 160, Multi-Hit 481, Crit-Sev 160</td></tr>
+<tr><td class="i">Deadringer&#x27;s Spirit Bells</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 321, Crit-Sev 321, Vigor 160</td></tr>
+<tr><td class="i">Overseer&#x27;s Overcharger</td><td>Fragment Zero</td><td>Strikethrough 321, Crit-Sev 160, Crit 321</td></tr>
+<tr><td class="i">Redmoon&#x27;s Randomizer</td><td>Skullcano</td><td>Crit-Sev 200, Crit 200, Vigor 401</td></tr>
+<tr><td class="i">Ragebot Prediction Analyzer</td><td>Rage Logic</td><td>Strikethrough 160, Multi-Hit 321, Crit 321</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Support System</th><td class="i">Soulrot Detector</td><td>Coldblood Citadel</td><td>Strikethrough 240, Multi-Hit 401, Crit 160</td></tr>
+<tr><td class="i">Parasite Detection Co-Processor</td><td>Outpost M-13</td><td>Multi-Hit 200, Crit-Sev 200, Crit 401</td></tr>
+<tr><td class="i">Sternal Pressure Sensor</td><td>Infestation</td><td>Strikethrough 160, Multi-Hit 160, Vigor 481</td></tr>
+<tr><td class="i">Captive Locator Beacon</td><td>Ruins of Kel Voreth</td><td>Multi-Hit 401, Crit-Sev 240, Vigor 160</td></tr>
+<tr><td class="i">Breeze-Bound Coagulator</td><td>Stormtalon&#x27;s Lair</td><td>Crit-Sev 200, Crit 401, Vigor 200</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Weapon Brace</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 401, Multi-Hit 240, Crit 160</td></tr>
+<tr><td class="i">Invoker&#x27;s Ammo Counter</td><td>Stormtalon&#x27;s Lair</td><td>Strikethrough 240, Crit 321, Vigor 240</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Implant</th><td class="i">Arterial Flow Regulator</td><td>Coldblood Citadel</td><td>Strikethrough 240, Crit-Sev 240, Crit 321</td></tr>
+<tr><td class="i">Nauseating Nasal Filters</td><td>Ultimate Protogames</td><td>Multi-Hit 321, Crit-Sev 240, Vigor 240</td></tr>
+<tr><td class="i">Moldwood Immune Booster</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 321, Crit-Sev 160, Vigor 321</td></tr>
+<tr><td class="i">Thundering Lightwire</td><td>Skullcano</td><td>Strikethrough 200, Crit-Sev 401, Crit 200</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Neural Bridge</td><td>Skullcano</td><td>Strikethrough 321, Multi-Hit 160, Vigor 321</td></tr>
+<tr><td class="i">Regurgitated Speed Module</td><td>Protogames Academy</td><td>Strikethrough 160, Multi-Hit 321, Crit 321</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Mem-Boost</td><td>Protogames Academy</td><td>Multi-Hit 321, Crit-Sev 160, Vigor 321</td></tr>
+</tbody></table></div>
+<h2>Heal</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Accessories Heal"><table class="bis"><thead><tr><th scope="col">Slot</th><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="7">Weapon Attachment</th><td class="i">Overlord&#x27;s Putrid Dice</td><td>Sanctuary of the Swordmaiden</td><td>Multi-Hit 401, Crit-Sev 200, Crit 200</td></tr>
+<tr><td class="i">Biophage Immolator</td><td>Sanctuary of the Swordmaiden</td><td>Focus Pool 36, Crit-Sev 160, Crit 401</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Foe-Tracker</td><td>Stormtalon&#x27;s Lair</td><td>Focus Pool 36, Crit 240, Intensity 321</td></tr>
+<tr><td class="i">Ekosian Burst Intensifier</td><td>Fragment Zero</td><td>Focus Pool 30, Crit-Sev 401, Intensity 200</td></tr>
+<tr><td class="i">Windblown Counterweight</td><td>Stormtalon&#x27;s Lair</td><td>Crit-Sev 401, Crit 200, Intensity 200</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Counterweight</td><td>Sanctuary of the Swordmaiden</td><td>Focus Pool 36, Multi-Hit 240, Crit-Sev 321</td></tr>
+<tr><td class="i">Breeze-Bound Alleviator</td><td>Stormtalon&#x27;s Lair</td><td>Focus Pool 60, Crit-Sev 160, Crit 240</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Support System</th><td class="i">Antiseptic Reservoir</td><td>Sanctuary of the Swordmaiden</td><td>Multi-Hit 160, Crit-Sev 321, Crit 321</td></tr>
+<tr><td class="i">Instant Corpsemaker</td><td>Ruins of Kel Voreth</td><td>Focus Pool 30, Crit-Sev 401, Intensity 200</td></tr>
+<tr><td class="i">Wound Criticizer 1645</td><td>Gauntlet</td><td>Focus Pool 24, Multi-Hit 481, Intensity 160</td></tr>
+<tr><td class="i">Invoker&#x27;s Power Gauge</td><td>Stormtalon&#x27;s Lair</td><td>Multi-Hit 401, Crit-Sev 240, Intensity 160</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Umbral Absorber</td><td>Sanctuary of the Swordmaiden</td><td>Focus Pool 24, Multi-Hit 160, Crit-Sev 481</td></tr>
+<tr><td class="i">Redmoon&#x27;s Regulator</td><td>Skullcano</td><td>Focus Pool 30, Crit-Sev 200, Crit 401</td></tr>
+<tr><td class="i">Digested Med Module</td><td>Protogames Academy</td><td>Multi-Hit 321, Crit-Sev 160, Crit 321</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Implant</th><td class="i">Iceblood Antifreeze</td><td>Coldblood Citadel</td><td>Focus Pool 30, Crit-Sev 401, Intensity 200</td></tr>
+<tr><td class="i">Gooey Gigatizer</td><td>Ultimate Protogames</td><td>Focus Pool 48, Multi-Hit 160, Crit 321</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Subcutaneous Grid</td><td>Skullcano</td><td>Focus Pool 48, Crit 321, Intensity 160</td></tr>
+<tr><td class="i">Thundering Adrenabooster</td><td>Skullcano</td><td>Multi-Hit 200, Crit 200, Intensity 401</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Bolsterchip</td><td>Protogames Academy</td><td>Focus Pool 24, Crit-Sev 321, Crit 321</td></tr>
+<tr><td class="i">Ikthian Invasive Implant</td><td>(Deep Space Exploration)</td><td>Multi-Hit 160, Crit-Sev 160, Crit 481</td></tr>
+<tr><td class="i">Retrofitted Cyberfolicle</td><td>Ruins of Kel Voreth</td><td>Focus Pool 30, Crit-Sev 200, Intensity 401</td></tr>
+<tr><td class="i">Internal Lopp Baster</td><td>Skullcano</td><td>Focus Pool 24, Multi-Hit 321, Crit 321</td></tr>
+</tbody></table></div>
+<h2>Tank</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Accessories Tank"><table class="bis"><thead><tr><th scope="col">Slot</th><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="8">Weapon Attachment</th><td class="i">Contaminated Crossguard</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 321, Deflect 160, Crit-Mit 321</td></tr>
+<tr><td class="i">Soulfrost Emitter</td><td>Coldblood Citadel</td><td>Deflect 321, Crit-Mit 240, Glance 240</td></tr>
+<tr><td class="i">Semi-Lethal Rotdriver</td><td>Ruins of Kel Voreth</td><td>Strikethrough 200, Deflect 200, Glance 401</td></tr>
+<tr><td class="i">Distress Signal Jammer</td><td>(Fragment Zero)</td><td>Strikethrough 160, Deflect 321, Crit-Mit 321</td></tr>
+<tr><td class="i">Flashy Weapon Bling</td><td>Gauntlet</td><td>Strikethrough 160, Crit-Mit 481, Glance 160</td></tr>
+<tr><td class="i">Dried Darkwitch Ears</td><td>Ruins of Kel Voreth</td><td>Deflect 240, Crit-Mit 240, Glance 321</td></tr>
+<tr><td class="i">Protostar&#x27;s Molecular Scissors</td><td>Ultimate Protogames</td><td>Strikethrough 321, Deflect 321, Crit-Mit 160</td></tr>
+<tr><td class="i">Breeze-Bound Anatomizer</td><td>Stormtalon&#x27;s Lair</td><td>Deflect 240, Crit-Mit 240, Glance 321</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Support System</th><td class="i">Soulrot Filtration Membrane</td><td>Coldblood Citadel</td><td>Strikethrough 200, Deflect 200, Glance 401</td></tr>
+<tr><td class="i">Overlord&#x27;s Rot Regulator</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 240, Deflect 401, Glance 160</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Back-Up</td><td>Protogames Academy</td><td>Strikethrough 160, Crit-Mit 160, Glance 481</td></tr>
+<tr><td class="i">Moldwood Equalizer</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 160, Deflect 321, Crit-Mit 321</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Bloodfilter</td><td>Sanctuary of the Swordmaiden</td><td>Deflect 240, Crit-Mit 321, Glance 240</td></tr>
+<tr><td class="i">Swarm Repulsor</td><td>Fragment Zero</td><td>Deflect 401, Crit-Mit 160, Glance 240</td></tr>
+<tr><td class="i">Invulnotronic Body Booster</td><td>Protogames Academy</td><td>Strikethrough 401, Deflect 240, Glance 160</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Implant</th><td class="i">Tank Implant 8 (name missing in the original)</td><td>Ultimate Protogames</td><td>Strikethrough 200, Deflect 401, Glance 200</td></tr>
+<tr><td class="i">Parabolic Bioradiator</td><td>Coldblood Citadel</td><td>Deflect 240, Crit-Mit 401, Glance 160</td></tr>
+<tr><td class="i">Aurin Salt Lick Implant</td><td>Infestation</td><td>Strikethrough 240, Crit-Mit 321, Glance 240</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Overclocker</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 321, Deflect 160, Glance 321</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Energizer</td><td>Stormtalon&#x27;s Lair</td><td>Strikethrough 160, Deflect 401, Crit-Mit 240</td></tr>
+<tr><td class="i">Grond&#x27;s Loose Screw</td><td>Ruins of Kel Voreth</td><td>Strikethrough 240, Deflect 401, Crit-Mit 160</td></tr>
+<tr><td class="i">Flame-Resistant Grafts</td><td>Sanctuary of the Swordmaiden</td><td>Strikethrough 200, Deflect 200, Glance 401</td></tr>
+<tr><td class="i">M-13 Graviton Absorber</td><td>Outpost M-13</td><td>Deflect 401, Crit-Mit 160, Glance 240</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf" aria-current="page">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

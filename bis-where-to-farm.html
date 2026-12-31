@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: where to farm Prime gear</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599" aria-current="page">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>Where to farm Prime gear</h1>
+<p class="sub">Every Prime item in the lists, grouped by the place it drops. Stats are on the item pages. For Redmoon Terror, see the <a href="bis-loot-tables.html">loot tables</a>. Items marked * have their location in brackets in the original, which doesn’t say why.</p>
+<ul class="jump">
+<li><a href="#coldblood-citadel">Coldblood Citadel</a> (51)</li>
+<li><a href="#deep-space-exploration">Deep Space Exploration</a> (11)</li>
+<li><a href="#evil-from-the-ether">Evil from the Ether</a> (13)</li>
+<li><a href="#fragment-zero">Fragment Zero</a> (14)</li>
+<li><a href="#gauntlet">Gauntlet</a> (13)</li>
+<li><a href="#infestation">Infestation</a> (12)</li>
+<li><a href="#outpost-m-13">Outpost M-13</a> (12)</li>
+<li><a href="#protogames-academy">Protogames Academy</a> (31)</li>
+<li><a href="#rage-logic">Rage Logic</a> (13)</li>
+<li><a href="#ruins-of-kel-voreth">Ruins of Kel Voreth</a> (39)</li>
+<li><a href="#sanctuary-of-the-swordmaiden">Sanctuary of the Swordmaiden</a> (128)</li>
+<li><a href="#skullcano">Skullcano</a> (56)</li>
+<li><a href="#space-madness">Space Madness</a> (14)</li>
+<li><a href="#stormtalon-s-lair">Stormtalon&#x27;s Lair</a> (57)</li>
+<li><a href="#ultimate-protogames">Ultimate Protogames</a> (30)</li>
+</ul>
+<h2 id="coldblood-citadel">Coldblood Citadel</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Coldblood Citadel"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Soul Defrosters</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Exanite Pain-Barbs</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">High-Caliber Peacebreakers</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Mind-Flayer Psyblade</td><td>Psyblade</td><td>Support</td></tr>
+<tr><td class="i">Obliterator Autocannon *</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Coldblood&#x27;s Iceblade</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="12">Light armor</th><td class="i">Katla&#x27;s Bloody Armet</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Soulfrost Shirt</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Soulrotten Gun Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Katla&#x27;s Bloody Bindings</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Hailstone Trousers</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Soulfrost Striders</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Soulrotten Faceguard</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Hailstone Epaulet</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Katla&#x27;s Bloody Shroud</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Soulrotten Chestwrap</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Soulfrost Snowpants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Hailstone Pantaloons</td><td>Legs</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="16">Medium armor</th><td class="i">Soulfrost Skullcap</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Ulfrid&#x27;s Rotten Deflectors</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Soulrotten Gauntlets</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Ulfrid&#x27;s Rotten Wraps</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Hailstone Snowboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Ulfrid&#x27;s Rotten Visor</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Hailstone Guardplates</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Soulrotten Brigandine</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Soulfrost Surcoat</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Hailstone Chillgloves</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Soulrotten Stranglers</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Soulrot Stompers</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Hailstone Chokers</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Soulrotten Thighwarmers</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Ulfrid&#x27;s Rotten Leggings</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Soulrotten Sabatons</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="10">Heavy armor</th><td class="i">Soulrotten Headgear</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Harizog&#x27;s Battleguards</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Golag&#x27;s Frosted Spaulders</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Hailstone Heartplate</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Golag&#x27;s Frosted Gauntlets</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Harizog&#x27;s Legplates</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Hailstone Helm</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Soulrotten Battleplate</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Hailstone Cuirass</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Golag&#x27;s Frosted Legplates</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="6">Accessory</th><td class="i">Soulrot Detector</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Arterial Flow Regulator</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Iceblood Antifreeze</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Soulfrost Emitter</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Soulrot Filtration Membrane</td><td>Support System</td><td>Tank</td></tr>
+<tr><td class="i">Parabolic Bioradiator</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Shield / gadget</th><td class="i">Impact Disruptor A-21</td><td>Shield</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="deep-space-exploration">Deep Space Exploration</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Deep Space Exploration"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Xenonaut Exo-Zapper</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Steelfin Slashblades *</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Ikthian Immolation Guns *</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Cosmic Killblade *</td><td>Psyblade</td><td>Support</td></tr>
+<tr><td class="i">Re-Executioner Autorifle *</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Rotfin Reaver *</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">CoGS-Issue Exam Gloves *</td><td>Hands</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Medium armor</th><td class="i">Helmsman Malini&#x27;s Helmet</td><td>Head</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Heavy armor</th><td class="i">Nodo&#x27;s Heavy Chestpiece</td><td>Chest</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Accessory</th><td class="i">CoGS Guidance System *</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Ikthian Invasive Implant *</td><td>Implant</td><td>Heal</td></tr>
+</tbody></table></div>
+<h2 id="evil-from-the-ether">Evil from the Ether</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Evil from the Ether"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">The Cure Handcannons</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Otherworldly Psyblade</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Ravenous Resonators</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Katja&#x27;s Claws</td><td>Claws</td><td>Support</td></tr>
+<tr><td class="i">Reaper Mercy Cannon</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Zarkhov&#x27;s Blade</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">Refugee Technopants</td><td>Legs</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium armor</th><td class="i">Ether-Touched Topcoat</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Weir&#x27;s Flight Pants</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Heavy armor</th><td class="i">Reaper&#x27;s Battleguards</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Kondovich&#x27;s Spaulders</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Shield / gadget</th><td class="i">Etheric Disturbance Detector</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Contagion Co-Processor</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="fragment-zero">Fragment Zero</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Fragment Zero"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Skeech Eliminators</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">De-Hagrification Spinblade</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Xenobite Incentivizers</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Pest Control Scalpels</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Zero Sum Skeechcannon</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Skeech-Slayer Zweihander</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">Gloves of the Overseer</td><td>Hands</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium armor</th><td class="i">Lola&#x27;s Shoulderpads</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Hugo&#x27;s Hauberk</td><td>Chest</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Heavy armor</th><td class="i">Egg Stompers</td><td>Feet</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Accessory</th><td class="i">Overseer&#x27;s Overcharger</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Ekosian Burst Intensifier</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Distress Signal Jammer *</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Swarm Repulsor</td><td>Support System</td><td>Tank</td></tr>
+</tbody></table></div>
+<h2 id="gauntlet">Gauntlet</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Gauntlet"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Shock King Shockers</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Slice &#x27;n Dice Knuck-Knives</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Darkspur Deck-Sweeper</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">The Handler&#x27;s Hamstringer</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Jakra&#x27;s Spare Pistols</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Brick&#x27;s Assassin Wheel</td><td>Psyblade</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">Gauntlet Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium armor</th><td class="i">Hagan&#x27;s Brainbucket</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Gauntlet Gauntlets</td><td>Hands</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Heavy armor</th><td class="i">Deathblade&#x27;s Mantle</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Accessory</th><td class="i">Wound Criticizer 1645</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Flashy Weapon Bling</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Shield / gadget</th><td class="i">Probability Alternator</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="infestation">Infestation</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Infestation"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Bardlet&#x27;s Hair Triggers</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Official X-82 Psy-Shredder</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Doc Cordwain&#x27;s Zip-Zappers</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Recycled Parasite Talons</td><td>Claws</td><td>Support</td></tr>
+<tr><td class="i">Heavy Vespan Blastcannon</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Captain Lairdell&#x27;s Toothpick</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">Blue Sparrow Pilot&#x27;s Cap</td><td>Head</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Medium armor</th><td class="i">Parasite-Resistant Coat</td><td>Chest</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Heavy armor</th><td class="i">Cyclopean Shoulder Guards</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Accessory</th><td class="i">Sternal Pressure Sensor</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Aurin Salt Lick Implant</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Shield / gadget</th><td class="i">Chua Tighty-Whitey Deflector</td><td>Shield</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="outpost-m-13">Outpost M-13</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Outpost M-13"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Foreman Krause&#x27;s Last Resorts</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Psi-Blade of Larval Eradication</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Hive Destroyer Mk2.5b</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Steady Traveler&#x27;s Big Blade</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Dr. Howe&#x27;s Defibrillators</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">M-13 Miner&#x27;s Shivs</td><td>Claws</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Light armor</th><td class="i">Frizlet-Trimmed Spaulders</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Goo-Covered Pod Stompers</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium armor</th><td class="i">M-13 Mining Boots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Slime-Encrusted Workgloves</td><td>Hands</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Accessory</th><td class="i">Parasite Detection Co-Processor</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">M-13 Graviton Absorber</td><td>Implant</td><td>Tank</td></tr>
+</tbody></table></div>
+<h2 id="protogames-academy">Protogames Academy</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Protogames Academy"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Inedible Blasters</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Mangled Psyblade</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Ingested Blastcannon *</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Wrathbone&#x27;s Toothpick</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Macerated Resonators</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Saliva-Covered Razors *</td><td>Claws</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Light armor</th><td class="i">Boldbeard&#x27;s Doublet</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Invulnotronic Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Slightly-Chewed Goggles</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Epaulets</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Invulnotronic Slippers</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Medium armor</th><td class="i">Half-Digested Spaulders</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Coat</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Invulnotronic Gauntlets</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Invulnotronic Headpiece</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Frock</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Battleguards</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Partially-Eaten Flak Pants</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Heavy armor</th><td class="i">Boldbeard&#x27;s Battlemask</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Invulnotronic Cuirass</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Blood-Stained Helmet</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Battlegloves</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Heavily-Gnawed Combat Boots</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="6">Accessory</th><td class="i">Regurgitated Speed Module</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Mem-Boost</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Digested Med Module</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Bolsterchip</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Boldbeard&#x27;s Back-Up</td><td>Support System</td><td>Tank</td></tr>
+<tr><td class="i">Invulnotronic Body Booster</td><td>Support System</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Shield / gadget</th><td class="i">Invulnotronic Defense Field</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Invulnotronic Inventotron</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="rage-logic">Rage Logic</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Rage Logic"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Raging Logic-Cannon</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Positron Freebot Force-Sword</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Ragebot Retirement Revolvers</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Speeder Servo-Slicer</td><td>Psyblade</td><td>Support</td></tr>
+<tr><td class="i">Ragebot Reprogrammers</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Tacticbot Anti-Virus Slicers</td><td>Claws</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Light armor</th><td class="i">Command Override Shoes</td><td>Feet</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium armor</th><td class="i">Chief Surveyor&#x27;s Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Assistant Surveyor&#x27;s Gloves</td><td>Hands</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Heavy armor</th><td class="i">AI Programmer&#x27;s Heavy Helmet</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Freebot Smarty Pants</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Accessory</th><td class="i">Ragebot Prediction Analyzer</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Shield / gadget</th><td class="i">Personal Protective Firewall</td><td>Shield</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="ruins-of-kel-voreth">Ruins of Kel Voreth</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Ruins of Kel Voreth"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Trogun&#x27;s Electroplaters</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Hand-Forge Stilettos *</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Serpentfire Assault Cannon</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Forgemaster&#x27;s Test Blade</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Pumera-Print Pistols</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Forgemaster&#x27;s Glaive</td><td>Psyblade</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="6">Light armor</th><td class="i">Mask of the Forgemaster</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Corpsemaker&#x27;s Pantaloons</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Darkwitch Legwraps</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Slavemaster&#x27;s Facade</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Darkwitch Vestments</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Corpsemaker&#x27;s Gaiters</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="9">Medium armor</th><td class="i">Corpsemaker&#x27;s Air Purifier</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Darkwitch Bloodboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Corpsemaker&#x27;s Filtration Unit</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Darkwitch Cuffs</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Thighplates of the Forge</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Drokk&#x27;s Captive Kickers</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Filter of the Darkwitch</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Slavemaster&#x27;s Fume Blocker</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Grond&#x27;s Wristplates</td><td>Hands</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Heavy armor</th><td class="i">Gurka&#x27;s Warpants</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Grond&#x27;s Exoweave Pants</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Prisoner&#x27;s Blast Shield</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Grond&#x27;s Strappy Breastplate</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Gurka&#x27;s Battlepants</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="6">Accessory</th><td class="i">Captive Locator Beacon</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Instant Corpsemaker</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Retrofitted Cyberfolicle</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Semi-Lethal Rotdriver</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Dried Darkwitch Ears</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Grond&#x27;s Loose Screw</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Shield / gadget</th><td class="i">Antithesis of the Corpsemaker</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Ablative Energy Heat Shield</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Darkwitch Barrier</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Gurka&#x27;s Acid Applicator</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Chains of the Bound</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Slavemaster&#x27;s Hourglass</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Telekinetic Forge Pincers</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="sanctuary-of-the-swordmaiden">Sanctuary of the Swordmaiden</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Sanctuary of the Swordmaiden"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Festering Flak Cannon *</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Corrupt Greatblade</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Selene&#x27;s Pestillent Pistols</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Selene&#x27;s Septic Blade</td><td>Psyblade</td><td>Support</td></tr>
+<tr><td class="i">Resonators of Ruin</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Razors of the Corrupted</td><td>Claws</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="31">Light armor</th><td class="i">Overlord&#x27;s Headband</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Tiara</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Guise</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Amice</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Contaminated Shroud</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Amice</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Moldwood Amice</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Shoulders</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Vestments</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Deadringer&#x27;s Grips</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Breeches</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Breeches</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Foot Pads</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Striders</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Flaming Dodgers</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Guise</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Crown</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Moldwood Chaplet</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Deadringer&#x27;s Shroud</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Moldwood Shoulderpads</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Shroud</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Tunic</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Chestwrap</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Flaming Polygloves</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Mitts</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Bindings</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Leg Wraps</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Flexipants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Contaminated Sandals</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Flaming Dancers</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="41">Medium armor</th><td class="i">Hammerfist&#x27;s Moldy Battlemask</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Headpiece</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Pauldron</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Pauldron</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Moldwood Battleguard</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Jerkin</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Contaminated Harness</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Deadringer&#x27;s Armor Jacket</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Stranglers</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Gauntlets</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Flexipants</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Omnipants</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Leg Wraps</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Polyboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Flaming Kicks</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Trompers</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Facade</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Visage</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Contaminated Pauldron</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Spaulder</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Moldwood Mediguard</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Grapples</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Deadringer&#x27;s Bracers</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Medigloves</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Moldwood Overpants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Overpants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Flaming Flexipants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Overlord&#x27;s Overboots</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Gravboots</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Cleats</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Flaming Steps</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Contaminated Faceguard</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Visor</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Deadringer&#x27;s Pauldron</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Flaming Shouldergear</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Overlord&#x27;s Carapace</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Deathbringers Overvest</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Deadringer&#x27;s Greatcoat</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Leggings</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Treads</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Darkboots</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="26">Heavy armor</th><td class="i">Flaming Helmet</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Armet</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Helm</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Deflectors</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Hauberk</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Deathgrips</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Moldwood Sap Gloves</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Omnigauntlets</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Greaves</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Contaminated Battle-Greaves</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Greaves</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Greaves</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Crushers</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Sabatons</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Deadringer&#x27;s Warboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Deadringer&#x27;s Warhelm</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Warguards</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Warding</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Omnivest</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Spiritmother&#x27;s Wargrips</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Deadringer&#x27;s Warpants</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Leg Plates</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Overlord&#x27;s Clawboots</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Contaminated Blade-Snappers</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Treads</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Sabatons</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="15">Accessory</th><td class="i">Contaminated Serration</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Deadringer&#x27;s Spirit Bells</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Weapon Brace</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Moldwood Immune Booster</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Overlord&#x27;s Putrid Dice</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Biophage Immolator</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Counterweight</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Antiseptic Reservoir</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Umbral Absorber</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Contaminated Crossguard</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Overlord&#x27;s Rot Regulator</td><td>Support System</td><td>Tank</td></tr>
+<tr><td class="i">Moldwood Equalizer</td><td>Support System</td><td>Tank</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Bloodfilter</td><td>Support System</td><td>Tank</td></tr>
+<tr><td class="i">Edgesmith&#x27;s Overclocker</td><td>Implant</td><td>Tank</td></tr>
+<tr><td class="i">Flame-Resistant Grafts</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="9">Shield / gadget</th><td class="i">Deadringer&#x27;s Interdictor</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Immolation Grid</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Darkspeaker&#x27;s Handbook</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Deathbringer&#x27;s Extender</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Hammerfist&#x27;s Moldy Fulcrum</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Death-Widget</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Life-Caller&#x27;s Crushing Appliance</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s War Drum</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Life-Weaver&#x27;s Multitool</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="skullcano">Skullcano</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Skullcano"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Redmoon&#x27;s Flintlocks</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Redmoon&#x27;s Chuck &#x27;n Cut</td><td>Psyblade</td><td>Support</td></tr>
+<tr><td class="i">Redmoon&#x27;s Resonators</td><td>Resonators</td><td>Support</td></tr>
+<tr><td class="i">Redmoon&#x27;s Rippers</td><td>Claws</td><td>Support</td></tr>
+<tr><td class="i">Redmoon&#x27;s Rend-Cannon</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Redmoon&#x27;s Reaver-Cleaver</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="9">Light armor</th><td class="i">Thundering Hat</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Redmoon&#x27;s Mantle</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Grease-Stained Shroud</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Tunic</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Overcooked Sneakers</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Scabbo&#x27;s Open-Toed Shoes</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Wrap</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Scabbo&#x27;s Vest</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Thundering Slippers</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="16">Medium armor</th><td class="i">Undercooked Helmet</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Chevrons</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Redmoon&#x27;s Clutches</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Charred Oven Mitts</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Thundering Pantaloons</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Scabbo&#x27;s Breeches</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Scabbo&#x27;s Wingplates</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Thundering Cuirass</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Shoes</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Sauce-Spattered Face Shield</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Scabbo&#x27;s Shoulders</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Epaulets</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Thundering Brigandine</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Redmoon&#x27;s Peacoat</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Scabbo&#x27;s Greaves</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Booties</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="14">Heavy armor</th><td class="i">Scabbo&#x27;s Billguards</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Tugga&#x27;s Fry Pans</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Stewed Carapace</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Chestplate</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Thundering Armguards</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Redmoon&#x27;s Legplates</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Scabbo&#x27;s Heavy Helmet</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Pauldrons</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Redmoon&#x27;s Shouldergear</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Appetizing Flak Vest</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Salt-Cured Bracers</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Thundering Bracers</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Scabbo&#x27;s Perchlets</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Neckstompers</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Accessory</th><td class="i">Redmoon&#x27;s Randomizer</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Thundering Lightwire</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Neural Bridge</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Redmoon&#x27;s Regulator</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Quartermaster&#x27;s Subcutaneous Grid</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Thundering Adrenabooster</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Internal Lopp Baster</td><td>Implant</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Shield / gadget</th><td class="i">Scabbo&#x27;s Shield-Cage</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Tugga&#x27;s Stew Thermometer</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Thundering Insulator</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Scabbo&#x27;s Wishbone</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="space-madness">Space Madness</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Space Madness"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Electro-Shock Therapizers</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Raving Wrist Razors</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Maniacal Musketoon</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Hallucinatory Hackblade *</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><td class="i">Psychotic Sixguns</td><td>Pistols</td><td>Support</td></tr>
+<tr><td class="i">Psycho Psyblade</td><td>Psyblade</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Light armor</th><td class="i">Strait Jacket</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Paranoia Parka</td><td>Chest</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Medium armor</th><td class="i">Crazy Coat</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Preposterous Pants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Madness Mittens *</td><td>Hands</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Heavy armor</th><td class="i">Deranged Dungarees</td><td>Legs</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Shield / gadget</th><td class="i">Batty Bulwark Projector</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">DIY Insanity Detector</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="stormtalon-s-lair">Stormtalon&#x27;s Lair</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Stormtalon&#x27;s Lair"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Stormtalon&#x27;s Autoguns</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Fanblade</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Shockers</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Claws</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Scattergun</td><td>Heavy Gun</td><td>Assault</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Storm-Sword</td><td>Greatsword</td><td>Assault</td></tr>
+<tr><th scope="rowgroup" rowspan="9">Light armor</th><td class="i">Invoker&#x27;s Chestwrap</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Breeches of the Overseer</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Breeze-Bound Slacks</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Legwraps</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Windblown Sneakers</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Invoker&#x27;s Goggles</td><td>Head</td><td>Heal</td></tr>
+<tr><td class="i">Breeze-Bound Cuffs</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Overpants of the Overseer</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Windblown Slippers</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="17">Medium armor</th><td class="i">Invoker&#x27;s Rebreather</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Windblown Chargers</td><td>Shoulder</td><td>DPS</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Chestguard</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Vambraces of the Overseer</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Breeze-Bound Pantaloons</td><td>Legs</td><td>DPS</td></tr>
+<tr><td class="i">Invoker&#x27;s Pauldron</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Breeze-Bound Shoulderpads</td><td>Shoulder</td><td>Heal</td></tr>
+<tr><td class="i">Windblown Gauntlets</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Flexipants of the Overseer</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Windblown Guards</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Breeze-Bound Spaulders</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Invoker&#x27;s Armorjacket</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Greaves</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Windblown Thighplates</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Invoker&#x27;s Flakpants</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Stompers of the Overseer</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Polyboots of the Overseer</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="13">Heavy armor</th><td class="i">Windblown Brain-Bucket</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Invoker&#x27;s Bassinet</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Breeze-Bound Bracers</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Bootplates of the Overseer</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Stormboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Shoulderbrace of the Overseer</td><td>Shoulder</td><td>Tank</td></tr>
+<tr><td class="i">Windblow Cuirass</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Bulwark</td><td>Chest</td><td>Tank</td></tr>
+<tr><td class="i">Invoker&#x27;s Vampbraces</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Breeze-Bound Wristguards</td><td>Hands</td><td>Tank</td></tr>
+<tr><td class="i">Invoker&#x27;s Greaves</td><td>Legs</td><td>Tank</td></tr>
+<tr><td class="i">Windblown Stompers</td><td>Feet</td><td>Tank</td></tr>
+<tr><td class="i">Sabatons of the Overseer</td><td>Feet</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="9">Accessory</th><td class="i">Polygrip of the Overseer</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Breeze-Bound Coagulator</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Invoker&#x27;s Ammo Counter</td><td>Support System</td><td>DPS</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Foe-Tracker</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Windblown Counterweight</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Breeze-Bound Alleviator</td><td>Weapon Attachment</td><td>Heal</td></tr>
+<tr><td class="i">Invoker&#x27;s Power Gauge</td><td>Support System</td><td>Heal</td></tr>
+<tr><td class="i">Breeze-Bound Anatomizer</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Energizer</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Shield / gadget</th><td class="i">Deflector of the Overseer</td><td>Shield</td><td>See effect</td></tr>
+<tr><td class="i">Windblown Savatron</td><td>Gadget</td><td>See effect</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Isoscelator</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+<h2 id="ultimate-protogames">Ultimate Protogames</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Ultimate Protogames"><table class="bis"><thead><tr><th scope="col">Type</th><th scope="col">Item</th><th scope="col">Slot</th><th scope="col">Role</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="6">Weapon</th><td class="i">Protostar&#x27;s Gorgo-Guns</td><td>Pistols</td><td>Assault</td></tr>
+<tr><td class="i">Protostar&#x27;s Psyslasher</td><td>Psyblade</td><td>Assault</td></tr>
+<tr><td class="i">Protostar&#x27;s Electro-Enders</td><td>Resonators</td><td>Assault</td></tr>
+<tr><td class="i">Protostar&#x27;s Climbing Claws</td><td>Claws</td><td>Assault</td></tr>
+<tr><td class="i">Protostar&#x27;s Maxi-Autocannon</td><td>Heavy Gun</td><td>Support</td></tr>
+<tr><td class="i">Protostar&#x27;s Giga-Shock Sword</td><td>Greatsword</td><td>Support</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Light armor</th><td class="i">Sticky Workcap</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Pre-Sweetened Polo</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Gluey Grippers</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Middle-Manager&#x27;s Mittens</td><td>Hands</td><td>Heal</td></tr>
+<tr><td class="i">Supervisor&#x27;s Wingtips</td><td>Feet</td><td>Heal</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Medium armor</th><td class="i">Original Formula Faceguard</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Oozing Overboots</td><td>Feet</td><td>DPS</td></tr>
+<tr><td class="i">Supply Manager&#x27;s Metavest</td><td>Chest</td><td>Heal</td></tr>
+<tr><td class="i">Slimy Sugarpants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Quality Controller&#x27;s Workpants</td><td>Legs</td><td>Heal</td></tr>
+<tr><td class="i">Caffeinated Kickers</td><td>Feet</td><td>Heal</td></tr>
+<tr><td class="i">Refreshing Refractor</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Phlegmy Flexisuit</td><td>Chest</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Heavy armor</th><td class="i">Senior Executive&#x27;s Protohelm</td><td>Head</td><td>DPS</td></tr>
+<tr><td class="i">Cola-Bean Breastplate</td><td>Chest</td><td>DPS</td></tr>
+<tr><td class="i">Snotty Stranglers</td><td>Hands</td><td>DPS</td></tr>
+<tr><td class="i">Thirst-Quenching Protohelm</td><td>Head</td><td>Tank</td></tr>
+<tr><td class="i">Seeping Sapgloves</td><td>Hands</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="5">Accessory</th><td class="i">Protostar&#x27;s Staple Applicator</td><td>Weapon Attachment</td><td>DPS</td></tr>
+<tr><td class="i">Nauseating Nasal Filters</td><td>Implant</td><td>DPS</td></tr>
+<tr><td class="i">Gooey Gigatizer</td><td>Implant</td><td>Heal</td></tr>
+<tr><td class="i">Protostar&#x27;s Molecular Scissors</td><td>Weapon Attachment</td><td>Tank</td></tr>
+<tr><td class="i">Tank Implant 8 (name missing in the original)</td><td>Implant</td><td>Tank</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Shield / gadget</th><td class="i">Carbonated Corevalve</td><td>Gadget</td><td>See effect</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599" aria-current="page">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

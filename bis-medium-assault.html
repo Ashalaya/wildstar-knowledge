@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Medium Assault</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8" aria-current="page">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main>
+<h1>Medium Assault</h1>
+<p class="sub">Redmoon Terror gear. Boss drops and class sets are shown at item level 135, their base level; vendor gear is locked at 130 and shaded. Class set pieces need the token for their slot.</p>
+<div class="wrap" tabindex="0" role="region" aria-label="Medium Assault"><table class="bis"><thead><tr><th scope="col">Slot</th><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Where to farm</th><th scope="col">Item level</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="4">Weapon</th><td class="i v">Sawbones Life Takers</td><td>Vendor (Medic)</td><td>Beloved Reputation (32,000)</td><td class="c">130</td><td class="d">Strikethrough 376, Multi-Hit 376, Vigor 188</td></tr>
+<tr><td class="i v">Scurvy Foe Slicer</td><td>Vendor (Stalker)</td><td>Beloved Reputation (32,000)</td><td class="c">130</td><td class="d">Strikethrough 376, Crit-Sev 376, Vigor 188</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Refibrillators</td><td>Medic set</td><td>Laveka the Dark-Hearted</td><td class="c">135</td><td class="d">Multi-Hit 319, Vigor 649</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Flensers</td><td>Stalker set</td><td>Laveka the Dark-Hearted</td><td class="c">135</td><td class="d">Crit-Sev 290, Crit-Hit 290, Vigor 387</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Head</th><td class="i">Splitting Headguard</td><td>Boss drop</td><td>Star-Eater the Voracious</td><td class="c">135</td><td class="d">Multi-Hit 516, Crit-Hit 516, Vigor 258</td></tr>
+<tr><td class="i v">Nimble Faceshield</td><td>Vendor</td><td>35 Triploons</td><td class="c">130</td><td class="d">Strikethrough 752, Vigor 501</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Facade</td><td>Medic set</td><td>Head token: Star-Eater the Voracious, Navigation Core</td><td class="c">135</td><td class="d">Multi-Hit 516, Crit-Hit 258, Vigor 516</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Facade</td><td>Stalker set</td><td>Head token: Star-Eater the Voracious, Navigation Core</td><td class="c">135</td><td class="d">Crit-Sev 387, Crit-Hit 387, Vigor 516</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Shoulder</th><td class="i">Shoulder Shredders</td><td>Boss drop</td><td>Swabbie Ski&#x27;li</td><td class="c">135</td><td class="d">Multi-Hit 645, Crit-Sev 387, Vigor 258</td></tr>
+<tr><td class="i v">Nimble Shoulders</td><td>Vendor</td><td>35 Triploons</td><td class="c">130</td><td class="d">Crit-Sev 877, Vigor 376</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Guard</td><td>Medic set</td><td>Shoulder token: Star-Eater the Voracious, Navigation Core</td><td class="c">135</td><td class="d">Strikethrough 775, Vigor 516</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Guard</td><td>Stalker set</td><td>Shoulder token: Star-Eater the Voracious, Navigation Core</td><td class="c">135</td><td class="d">Strikethrough 904, Crit-Hit 387</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Chest</th><td class="i">Gravity Shell</td><td>Boss drop</td><td>Navigation Core</td><td class="c">135</td><td class="d">Strikethrough 968, Vigor 645</td></tr>
+<tr><td class="i v">Nimble Chestpiece</td><td>Vendor</td><td>50 Triploons</td><td class="c">130</td><td class="d">Multi-Hit 313, Crit-Sev 313, Vigor 940</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Frock</td><td>Medic set</td><td>Chest token: Redmoon Engineers, Mordechai Redmoon</td><td class="c">135</td><td class="d">Multi-Hit 1,130, Crit-Sev 484</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Jacket</td><td>Stalker set</td><td>Chest token: Redmoon Engineers, Mordechai Redmoon</td><td class="c">135</td><td class="d">Multi-Hit 484, Crit-Hit 484, Vigor 645</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Hands</th><td class="i">Overdrivers</td><td>Boss drop</td><td>Redmoon Engineers</td><td class="c">135</td><td class="d">Strikethrough 387, Crit-Sev 290, Vigor 290</td></tr>
+<tr><td class="i v">Nimble Gloves</td><td>Vendor</td><td>Liked Reputation (2,000)</td><td class="c">130</td><td class="d">Strikethrough 376, Multi-Hit 376, Vigor 188</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Gauntlets</td><td>Medic set</td><td>Hands token: Swabbie Ski&#x27;li, The Robomination</td><td class="c">135</td><td class="d">Multi-Hit 387, Vigor 581</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Gauntlets</td><td>Stalker set</td><td>Hands token: Swabbie Ski&#x27;li, The Robomination</td><td class="c">135</td><td class="d">Multi-Hit 193, Crit-Sev 387, Crit-Hit 387</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Legs</th><td class="i">Voodoo Covers</td><td>Boss drop</td><td>Mordechai Redmoon</td><td class="c">135</td><td class="d">Crit-Sev 968, Crit-HIt 645</td></tr>
+<tr><td class="i v">Nimble Pants</td><td>Vendor</td><td>Popular Reputation (8,000)</td><td class="c">130</td><td class="d">Multi-Hit 626, Vigor 940</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Breeches</td><td>Medic set</td><td>Legs token: Redmoon Engineers, Mordechai Redmoon</td><td class="c">135</td><td class="d">Strikethrough 807, Multi-Hit 484, Crit-Sev 322</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Breeches</td><td>Stalker set</td><td>Legs token: Redmoon Engineers, Mordechai Redmoon</td><td class="c">135</td><td class="d">Strikethrough 968, Vigor 645</td></tr>
+<tr><th scope="rowgroup" rowspan="4">Feet</th><td class="i">Noxious Stompers</td><td>Boss drop</td><td>The Robomination</td><td class="c">135</td><td class="d">Multi-Hit 387, Vigor 581</td></tr>
+<tr><td class="i v">Nimble Treads</td><td>Vendor</td><td>20 Triploons</td><td class="c">130</td><td class="d">Crit-Hit 705, Vigor 235</td></tr>
+<tr><td class="i">Dread Raider&#x27;s Gravboots</td><td>Medic set</td><td>Feet token: Swabbie Ski&#x27;li, The Robomination</td><td class="c">135</td><td class="d">Strikethrough 387, Multi-Hit 193, Vigor 387</td></tr>
+<tr><td class="i">Fiendish Freebooter&#x27;s Gravboots</td><td>Stalker set</td><td>Feet token: Swabbie Ski&#x27;li, The Robomination</td><td class="c">135</td><td class="d">Strikethrough 581, Crit-Sev 387</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Weapon Attachment</th><td class="i">Ish&#x27;amel&#x27;s Frizlet Spike</td><td>Boss drop</td><td>Minibosses</td><td class="c">135</td><td class="d">Multi-Hit 516, Vigor 775</td></tr>
+<tr><td class="i">Spooky Pirate&#x27;s Bane</td><td>Boss drop</td><td>The Robomination</td><td class="c">135</td><td class="d">Crit-Hit 387, Vigor 904</td></tr>
+<tr><td class="i v">Unreliable IFF Relay</td><td>Vendor</td><td>15 Triploons</td><td class="c">130</td><td class="d">Strikethrough 752, Crit-Sev 501</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Support System</th><td class="i">Captain Redmoon&#x27;s Log</td><td>Boss drop</td><td>Minibosses</td><td class="c">135</td><td class="d">Strikethrough 904, Multi-Hit 387</td></tr>
+<tr><td class="i">Gotrut Distillation Rig</td><td>Boss drop</td><td>Swabbie Ski&#x27;li</td><td class="c">135</td><td class="d">Strikethrough 775, Crit-Hit 516</td></tr>
+<tr><td class="i v">Overheating Regulator</td><td>Vendor</td><td>Accepted Reputation (4,000)</td><td class="c">130</td><td class="d">Crit-Sev 313, Vigor 940</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Implant</th><td class="i">Alacrity Cipher</td><td>Boss drop</td><td>Minibosses</td><td class="c">135</td><td class="d">Crit-Sev 387, Vigor 904</td></tr>
+<tr><td class="i">Pinpoint Agonizer</td><td>Boss drop</td><td>The Robomination</td><td class="c">135</td><td class="d">Strikethrough 775, Multi-Hit 258, Crit-Hit 258</td></tr>
+<tr><td class="i v">Dimunitive Cyber-Toe</td><td>Vendor</td><td>Esteemed Reptutation (16,000)</td><td class="c">130</td><td class="d">Multi-Hit 313, Vigor 940</td></tr>
+<tr><th scope="rowgroup" rowspan="3">Shield</th><td class="i">Frontline Bulwark</td><td>Boss drop</td><td>Minibosses, Mordechai Redmoon</td><td class="c"></td><td class="d">Shield 32,906, Shield-Mit 25%, Shield-Reboot 5.13s, Shield-Regen 20%
+
+Amplified Augmentation: On dealing a Multi-Hit or Critical damage while you are above 50% shields, gain an Empower.
+
+Empower: Increases your Assault Power Rating by 708 for 5 seconds.</td></tr>
+<tr><td class="i">Three-Sixty 0G Aegis</td><td>Boss drop</td><td>Mutiny Minibosses</td><td class="c"></td><td class="d">Shield 29,250, Shield-Mit 25%, Shield-Reboot 2.69s, Shield-Regen 20%
+
+Energized Destruction: Gain an Empower Based on your Shields.
+
+Empower: Increases Critical Hit Rating by 
+0-24% - 566
+25-49% - 850
+50-74% - 1133
+75-100% - 1416</td></tr>
+<tr><td class="i v">Eeklu Defense Pattern</td><td>Vendor</td><td>15 Triploons</td><td class="c"></td><td class="d">Shield 29,250, Shield-Mit 62.5%, Shield-Reboot 5.13s, Shield-Regen 15%</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Gadget</th><td class="i">Emergency Re-Rebreather</td><td>Boss drop</td><td>Star-Eater the Voracious</td><td class="c"></td><td class="d">Use: Dearth No More:
+Gain an Empower based on the lowest value between your Critical Hit Rating or Multi-Hit Chance Rating for 10 seconds.
+
+Critical Hit Rating: Critical Hit Chance Rating and Critical Hit Severity Rating increased by 3540.
+
+Multi-Hit Rating: Multi-Hit Chance Rating and Multi-Hit Severity Rating increased by 3540.</td></tr>
+<tr><td class="i">Overclocked Bilgepump</td><td>Boss drop</td><td>Redmoon Engineers</td><td class="c"></td><td class="d">Use: Adaptive Ferocity:
+Above 75% health:
+Increase Vigor Rating by 5664 for 10 seconds.
+
+Below 75% health:
+Increase Lifesteal Rating  by 5664 for 10 seconds.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Key</th><td class="i v">Redmoon Insignia</td><td>Vendor</td><td>Popular (8,000) + 75 Triploons</td><td class="c"></td><td class="d">Assault Power 708, Support Power 708, Health 1,274</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8" aria-current="page">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

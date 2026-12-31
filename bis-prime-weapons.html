@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Prime Weapons</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf" aria-current="page">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>Prime Weapons</h1>
+<p class="sub">Stats at item level 80, the current server limit. The original marks this tab as work in progress. 6 entries that only had a placeholder name and no location are left out. Locations in brackets are written that way in the original, which doesn’t say why.</p>
+<h2>Assault</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Weapons Assault"><table class="bis"><thead><tr><th scope="col">Weapon</th><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="7">Pistols</th><td class="i">Skeech Eliminators</td><td>Fragment Zero</td><td>Multi-Hit 240, Crit 361</td></tr>
+<tr><td class="i">Foreman Krause&#x27;s Last Resorts</td><td>Outpost M-13</td><td>Strikethrough 361, Crit-Sev 240</td></tr>
+<tr><td class="i">Bardlet&#x27;s Hair Triggers</td><td>Infestation</td><td>Crit-Sev 150, Crit 451</td></tr>
+<tr><td class="i">The Cure Handcannons</td><td>Evil from the Ether</td><td>Crit-Sev 451, Crit 150</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Autoguns</td><td>Stormtalon&#x27;s Lair</td><td>Multi-Hit 361, Crit 240</td></tr>
+<tr><td class="i">Protostar&#x27;s Gorgo-Guns</td><td>Ultimate Protogames</td><td>Strikethrough 451, Multi-Hit 150</td></tr>
+<tr><td class="i">Inedible Blasters</td><td>Protogames Academy</td><td>Strikethrough 451, Crit 150</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Psyblade</th><td class="i">De-Hagrification Spinblade</td><td>Fragment Zero</td><td>Strikethrough 301, Crit 301</td></tr>
+<tr><td class="i">Psi-Blade of Larval Eradication</td><td>Outpost M-13</td><td>Crit-Sev 180, Crit 421</td></tr>
+<tr><td class="i">Official X-82 Psy-Shredder</td><td>Infestation</td><td>Crit-Sev 421, Crit 180</td></tr>
+<tr><td class="i">Otherworldly Psyblade</td><td>Evil from the Ether</td><td>Multi-Hit 240, Crit-Sev 361</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Fanblade</td><td>Stormtalon&#x27;s Lair</td><td>Multi-Hit 361, Crit-Sev 240</td></tr>
+<tr><td class="i">Protostar&#x27;s Psyslasher</td><td>Ultimate Protogames</td><td>Strikethrough 180, Crit-Sev 421</td></tr>
+<tr><td class="i">Mangled Psyblade</td><td>Protogames Academy</td><td>Multi-Hit 451, Crit 150</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Resonators</th><td class="i">Xenobite Incentivizers</td><td>Fragment Zero</td><td>Multi-Hit 150, Crit-Sev 451</td></tr>
+<tr><td class="i">Xenonaut Exo-Zapper</td><td>Deep Space Exploration</td><td>Multi-Hit 180, Crit 421</td></tr>
+<tr><td class="i">Electro-Shock Therapizers</td><td>Space Madness</td><td>Multi-Hit 150, Crit-Sev 451</td></tr>
+<tr><td class="i">Shock King Shockers</td><td>Gauntlet</td><td>Multi-Hit 150, Crit 451</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Shockers</td><td>Stormtalon&#x27;s Lair</td><td>Multi-Hit 451, Crit 150</td></tr>
+<tr><td class="i">Protostar&#x27;s Electro-Enders</td><td>Ultimate Protogames</td><td>Multi-Hit 451, Crit-Sev 150</td></tr>
+<tr><td class="i">Soul Defrosters</td><td>Coldblood Citadel</td><td>Crit-Sev 150, Crit 451</td></tr>
+<tr><td class="i">Trogun&#x27;s Electroplaters</td><td>Ruins of Kel Voreth</td><td>Crit-Sev 361, Crit 240</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Claws</th><td class="i">Pest Control Scalpels</td><td>Fragment Zero</td><td>Multi-Hit 421, Crit-Sev 180</td></tr>
+<tr><td class="i">Steelfin Slashblades</td><td>(Deep Space Exploration)</td><td>Crit-Sev 150, Crit 451</td></tr>
+<tr><td class="i">Raving Wrist Razors</td><td>Space Madness</td><td>Multi-Hit 361, Crit 240</td></tr>
+<tr><td class="i">Slice &#x27;n Dice Knuck-Knives</td><td>Gauntlet</td><td>Multi-Hit 421, Crit-Sev 180</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Claws</td><td>Stormtalon&#x27;s Lair</td><td>Strikethrough 301, Crit 301</td></tr>
+<tr><td class="i">Protostar&#x27;s Climbing Claws</td><td>Ultimate Protogames</td><td>Crit-Sev 451, Crit 150</td></tr>
+<tr><td class="i">Exanite Pain-Barbs</td><td>Coldblood Citadel</td><td>Multi-Hit 150, Crit 451</td></tr>
+<tr><td class="i">Hand-Forge Stilettos</td><td>(Ruins of Kel Voreth)</td><td>Multi-Hit 451, Crit 150</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Heavy Gun</th><td class="i">Raging Logic-Cannon</td><td>Rage Logic</td><td>Multi-Hit 301, Crit-Sev 301</td></tr>
+<tr><td class="i">Hive Destroyer Mk2.5b</td><td>Outpost M-13</td><td>Strikethrough 451, Crit-Sev 150</td></tr>
+<tr><td class="i">Maniacal Musketoon</td><td>Space Madness</td><td>Multi-Hit 150, Crit 451</td></tr>
+<tr><td class="i">Darkspur Deck-Sweeper</td><td>Gauntlet</td><td>Multi-Hit 421, Crit 180</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Scattergun</td><td>Stormtalon&#x27;s Lair</td><td>Strikethrough 301, Crit-Sev 301</td></tr>
+<tr><td class="i">Festering Flak Cannon</td><td>(Sanctuary of the Swordmaiden)</td><td>Multi-Hit 451, Crit 150</td></tr>
+<tr><td class="i">Ingested Blastcannon</td><td>(Protogames Academy)</td><td>Crit-Sev 361, Crit 240</td></tr>
+<tr><td class="i">Serpentfire Assault Cannon</td><td>Ruins of Kel Voreth</td><td>Multi-Hit 180, Crit-Sev 421</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Greatsword</th><td class="i">Positron Freebot Force-Sword</td><td>Rage Logic</td><td>Strikethrough 301, Crit-Sev 301</td></tr>
+<tr><td class="i">Steady Traveler&#x27;s Big Blade</td><td>Outpost M-13</td><td>Crit-Sev 301, Crit 301</td></tr>
+<tr><td class="i">Hallucinatory Hackblade</td><td>(Space Madness)</td><td>Multi-Hit 240, Crit 361</td></tr>
+<tr><td class="i">The Handler&#x27;s Hamstringer</td><td>Gauntlet</td><td>Multi-Hit 361, Crit 240</td></tr>
+<tr><td class="i">Stormtalon&#x27;s Storm-Sword</td><td>Stormtalon&#x27;s Lair</td><td>Strikethrough 150, Crit-Sev 451</td></tr>
+<tr><td class="i">Corrupt Greatblade</td><td>Sanctuary of the Swordmaiden</td><td>Multi-Hit 451, Crit-Sev 150</td></tr>
+<tr><td class="i">Wrathbone&#x27;s Toothpick</td><td>Protogames Academy</td><td>Strikethrough 421, Crit 180</td></tr>
+<tr><td class="i">Forgemaster&#x27;s Test Blade</td><td>Ruins of Kel Voreth</td><td>Multi-Hit 301, Crit 301</td></tr>
+</tbody></table></div>
+<h2>Support</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Prime Weapons Support"><table class="bis"><thead><tr><th scope="col">Weapon</th><th scope="col">Item</th><th scope="col">Where to farm</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="8">Pistols</th><td class="i">Ragebot Retirement Revolvers</td><td>Rage Logic</td><td>Multi-Hit 180, Crit 421</td></tr>
+<tr><td class="i">Ikthian Immolation Guns</td><td>(Deep Space Exploration)</td><td>Multi-Hit 240, Crit-Sev 361</td></tr>
+<tr><td class="i">Psychotic Sixguns</td><td>Space Madness</td><td>Multi-Hit 301, Crit 301</td></tr>
+<tr><td class="i">Jakra&#x27;s Spare Pistols</td><td>Gauntlet</td><td>Crit-Sev 180, Crit 421</td></tr>
+<tr><td class="i">Redmoon&#x27;s Flintlocks</td><td>Skullcano</td><td>Crit-Sev 240, Crit 361</td></tr>
+<tr><td class="i">Selene&#x27;s Pestillent Pistols</td><td>Sanctuary of the Swordmaiden</td><td>Crit-Sev 421, Crit 180</td></tr>
+<tr><td class="i">High-Caliber Peacebreakers</td><td>Coldblood Citadel</td><td>Focus Pool 54, Crit-Sev 240</td></tr>
+<tr><td class="i">Pumera-Print Pistols</td><td>Ruins of Kel Voreth</td><td>Multi-Hit 180, Crit-Sev 421</td></tr>
+<tr><th scope="rowgroup" rowspan="8">Psyblade</th><td class="i">Speeder Servo-Slicer</td><td>Rage Logic</td><td>Crit-Sev 301, Crit 301</td></tr>
+<tr><td class="i">Cosmic Killblade</td><td>(Deep Space Exploration)</td><td>Multi-Hit 301, Crit-Sev 301</td></tr>
+<tr><td class="i">Psycho Psyblade</td><td>Space Madness</td><td>Focus Pool 36, Multi-Hit 361</td></tr>
+<tr><td class="i">Brick&#x27;s Assassin Wheel</td><td>Gauntlet</td><td>Crit-Sev 180, Crit 421</td></tr>
+<tr><td class="i">Redmoon&#x27;s Chuck &#x27;n Cut</td><td>Skullcano</td><td>Multi-Hit 150, Crit 451</td></tr>
+<tr><td class="i">Selene&#x27;s Septic Blade</td><td>Sanctuary of the Swordmaiden</td><td>Multi-Hit 240, Crit-Sev 361</td></tr>
+<tr><td class="i">Mind-Flayer Psyblade</td><td>Coldblood Citadel</td><td>Crit-Sev 421, Crit 180</td></tr>
+<tr><td class="i">Forgemaster&#x27;s Glaive</td><td>Ruins of Kel Voreth</td><td>Crit-Sev 240, Crit 361</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Resonators</th><td class="i">Ragebot Reprogrammers</td><td>Rage Logic</td><td>Focus Pool 67, Crit 150</td></tr>
+<tr><td class="i">Dr. Howe&#x27;s Defibrillators</td><td>Outpost M-13</td><td>Multi-Hit 451, Crit 150</td></tr>
+<tr><td class="i">Doc Cordwain&#x27;s Zip-Zappers</td><td>Infestation</td><td>Crit-Sev 150, Crit 451</td></tr>
+<tr><td class="i">Ravenous Resonators</td><td>Evil from the Ether</td><td>Focus Pool 22, Crit 451</td></tr>
+<tr><td class="i">Redmoon&#x27;s Resonators</td><td>Skullcano</td><td>Multi-Hit 180, Crit-Sev 421</td></tr>
+<tr><td class="i">Resonators of Ruin</td><td>Sanctuary of the Swordmaiden</td><td>Multi-Hit 150, Crit-Sev 451</td></tr>
+<tr><td class="i">Macerated Resonators</td><td>Protogames Academy</td><td>Multi-Hit 150, Crit 451</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Claws</th><td class="i">Tacticbot Anti-Virus Slicers</td><td>Rage Logic</td><td>Deflect 150, Glance 451</td></tr>
+<tr><td class="i">M-13 Miner&#x27;s Shivs</td><td>Outpost M-13</td><td>Strikethrough 421, Glance 180</td></tr>
+<tr><td class="i">Recycled Parasite Talons</td><td>Infestation</td><td>Strikethrough 361, Deflect 240</td></tr>
+<tr><td class="i">Katja&#x27;s Claws</td><td>Evil from the Ether</td><td>Strikethrough 301, Deflect 301</td></tr>
+<tr><td class="i">Redmoon&#x27;s Rippers</td><td>Skullcano</td><td>Strikethrough 421, Glance 180</td></tr>
+<tr><td class="i">Razors of the Corrupted</td><td>Sanctuary of the Swordmaiden</td><td>Deflect 361, Glance 240</td></tr>
+<tr><td class="i">Saliva-Covered Razors</td><td>(Protogames Academy)</td><td>Strikethrough 240, Deflect 361</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Heavy Gun</th><td class="i">Zero Sum Skeechcannon</td><td>Fragment Zero</td><td>Deflect 451, Glance 150</td></tr>
+<tr><td class="i">Re-Executioner Autorifle</td><td>(Deep Space Exploration)</td><td>Strikethrough 240, Deflect 361</td></tr>
+<tr><td class="i">Heavy Vespan Blastcannon</td><td>Infestation</td><td>Strikethrough 180, Deflect 421</td></tr>
+<tr><td class="i">Reaper Mercy Cannon</td><td>Evil from the Ether</td><td>Deflect 150, Glance 451</td></tr>
+<tr><td class="i">Redmoon&#x27;s Rend-Cannon</td><td>Skullcano</td><td>Deflect 301, Glance 301</td></tr>
+<tr><td class="i">Protostar&#x27;s Maxi-Autocannon</td><td>Ultimate Protogames</td><td>Strikethrough 361, Deflect 240</td></tr>
+<tr><td class="i">Obliterator Autocannon</td><td>(Coldblood Citadel)</td><td>Strikethrough 361, Glance 240</td></tr>
+<tr><th scope="rowgroup" rowspan="7">Greatsword</th><td class="i">Skeech-Slayer Zweihander</td><td>Fragment Zero</td><td>Strikethrough 361, Deflect 240</td></tr>
+<tr><td class="i">Rotfin Reaver</td><td>(Deep Space Exploration)</td><td>Deflect 421, Glance 180</td></tr>
+<tr><td class="i">Captain Lairdell&#x27;s Toothpick</td><td>Infestation</td><td>Strikethrough 180, Glance 421</td></tr>
+<tr><td class="i">Zarkhov&#x27;s Blade</td><td>Evil from the Ether</td><td>Deflect 180, Glance 421</td></tr>
+<tr><td class="i">Redmoon&#x27;s Reaver-Cleaver</td><td>Skullcano</td><td>Strikethrough 150, Deflect 451</td></tr>
+<tr><td class="i">Protostar&#x27;s Giga-Shock Sword</td><td>Ultimate Protogames</td><td>Deflect 301, Glance 301</td></tr>
+<tr><td class="i">Coldblood&#x27;s Iceblade</td><td>Coldblood Citadel</td><td>Deflect 240, Glance 361</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf" aria-current="page">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>

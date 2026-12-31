@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar level 50 PvE builds</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html" aria-current="page">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li><li><a href="bis.html">BiS lists</a></li></ul></nav>
+<main class="text">
+<h1>WildStar level 50 PvE builds</h1>
+<p class="sub">Last update: 2017-05-24. Pick a class above to see its builds.</p>
+<h2>Introduction</h2>
+<p>Have you ever felt like your raid performance is lower than it should be ?</p>
+<p>Do you want to feel the speed and momentum of carrying your raid to victory and swim in loot and glory ?</p>
+<p>Are you someone who doesn&#x27;t want to do any research and hit a dummy for hours ?</p>
+<p>Then this is THE sheet for you !</p>
+<h2>Instructions</h2>
+<ol class="notes">
+<li>These builds in most cases show your character progress based on whether you have full ability points, amps, class sets</li>
+<li>Make sure to read the section BELOW the table and notes for details on how to read the builds and utility usage</li>
+<li>Different rows are different builds. Start from the top and as your character gears up go down and check the requirements</li>
+<li>Most of these builds are PURE dps/tank/heal, before an encounter check if it requires any extra utility</li>
+<li>These builds DO NOT contain primal matrix... yet.</li>
+</ol>
+<h2>Contributors</h2>
+<ul class="people">
+<li>&lt;CODEX&gt; GigaWoot Prime</li>
+<li>&lt;CODEX&gt; Carp Solomon</li>
+<li>&lt;BLOODPACT&gt; Sushi Core</li>
+<li>&lt;NIHILISM&gt; Gnar Kada</li>
+<li>&lt;NIHILISM&gt; Moultak Drivakynn</li>
+<li>&lt;THE UTOPIA&gt; Valym</li>
+<li>&lt;TFP&gt; Sciomachist Zeta</li>
+<li>&lt;CUPCAKES&gt; Rains Heals</li>
+<li>&lt;CUPCAKES&gt; Ringo Star</li>
+<li>&lt;CUPCAKES&gt; Beusta Flex</li>
+<li>&lt;CUPCAKES&gt; Yaloshi Kishidan</li>
+<li>&lt;DNP&gt; Kattle Badger</li>
+<li>&lt;DNP&gt; Dainjre Dainjre</li>
+<li>&lt;DNP&gt; Shred MD</li>
+</ul>
+<h2>Want to contribute ?</h2>
+<p>Spotted a mistake or have a build to share ? Contributions are welcome ! Open an issue or a pull request on GitHub: <a href="https://github.com/Ashalaya/wildstar-knowledge" target="_blank" rel="noopener noreferrer">https://github.com/Ashalaya/wildstar-knowledge</a></p>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html" aria-current="page">Read me</a></li><li><a href="warrior.html" style="--c:#ea9999">Warrior</a></li><li><a href="engineer.html" style="--c:#ffe599">Engineer</a></li><li><a href="stalker.html" style="--c:#b4a7d6">Stalker</a></li><li><a href="medic.html" style="--c:#b6d7a8">Medic</a></li><li><a href="slinger.html" style="--c:#f9cb9c">Slinger</a></li><li><a href="esper.html" style="--c:#9fc5e8">Esper</a></li><li><a href="primal-matrix.html" style="--c:#b9acdf">Primal Matrix</a></li><li><a href="bis.html">BiS lists</a></li></ul></nav>
+</body>
+</html>

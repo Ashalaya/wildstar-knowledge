@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>WildStar BiS: Prime Augmentors</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1b1b1f;--mut:#5c5c66;--link:#1155cc;--line:#1b1b1f;--rule:#c9c9d1;--head:#efefef}
+@media (prefers-color-scheme:dark){:root{--bg:#17171b;--fg:#ececf0;--mut:#a5a5b0;--link:#8ab4f8;--rule:#44444e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Arial,Helvetica,sans-serif}
+main,nav ul{max-width:1560px;margin:0 auto;padding:24px 16px}
+main.text{max-width:1000px}
+a{color:var(--link)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding-top:12px;padding-bottom:12px}
+nav.top{border-bottom:1px solid var(--rule)}
+nav.bottom{border-top:1px solid var(--rule);margin-top:24px}
+nav a{display:block;padding:8px 14px;border:1px solid var(--rule);border-bottom:4px solid var(--c,var(--rule));color:var(--fg);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{background:var(--c,#efefef);color:#111;font-weight:bold;border-color:var(--c,#efefef)}
+a:focus-visible,.wrap:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1{font-size:1.6rem;line-height:1.2;margin:0}
+h2{font-size:1.25rem;margin:36px 0 10px}
+h3{font-size:1rem;margin:18px 0 4px}
+.sub{color:var(--mut);margin:4px 0 16px}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #1b1b1f;margin-right:6px;vertical-align:-2px}
+.wrap{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;border-top:1px solid var(--line);border-left:1px solid var(--line);color:#111;font-size:13px;line-height:1.3;width:100%}
+table a{color:#0b3d91;font-weight:bold}
+.builds{min-width:1400px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;text-align:center;vertical-align:middle}
+thead th{background:var(--head)}
+.builds tbody th{position:sticky;left:0;z-index:1;min-width:104px}
+.builds thead th:first-child{position:sticky;left:0;z-index:2}
+.t{padding:6px 4px;font-weight:bold;min-width:28px}
+.n{min-width:105px}
+.lvl,.lvl th{background:#ff0}.full,.full th{background:#a4c2f4}.ds,.ds th{background:#b6d7a8}.ga,.ga th{background:#b4a7d6}.rmt,.rmt th{background:#ea9999}
+ul.notes,ol.notes{margin:0;padding-left:22px;max-width:90ch}
+.notes li{margin:4px 0}
+.people{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 24px}
+.matrix{font-size:15px}.matrix td{background:#fff}.matrix td:last-child{text-align:left}
+
+.bis{min-width:620px;font-size:14px}.bis td{background:#fff;text-align:left}.bis tbody th{background:#f3f3f3}
+.bis td.i{font-weight:bold}.bis td.v{background:#cfe0e4}.bis td.c{text-align:center}
+.bis td.d{white-space:pre-line;min-width:260px}
+.loot{min-width:1500px}.loot td{background:#fff}.loot tbody th{background:#f3f3f3}.loot tbody th:first-child{position:sticky;left:0;z-index:1}.loot tr.b td{background:#f3f3f3;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:24px 0}
+.cards a{display:block;border:1px solid var(--rule);border-top:6px solid var(--c);padding:18px;color:var(--fg);text-decoration:none}
+.cards a:hover b,.cards a:focus b{text-decoration:underline}.cards b{display:block;font-size:1.25rem;margin-bottom:4px}
+.jump{columns:220px;padding-left:20px}h2{scroll-margin-top:12px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages (top)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf" aria-current="page">Prime Augmentors</a></li></ul></nav>
+<main class="text">
+<h1>Prime Augmentors</h1>
+<p class="sub">Stats at item level 80, the current server limit. The original marks this tab as work in progress. It gives no drop locations for these items. [xx] and [yy] stand for values that depend on the item level; the original never filled them in.</p>
+<h2>Shoulder and legs</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Augmentors"><table class="bis"><thead><tr><th scope="col">For</th><th scope="col">Slot</th><th scope="col">Item</th><th scope="col">Stats</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="2">Light Assault</th><td class="c">Shoulder</td><td class="i">Long-Term Evolution Buffer</td><td>Crit-Sev 321, Crit 321, Vigor 160</td></tr>
+<tr><td class="c">Legs</td><td class="i">Static Noise Coat</td><td>Strikethrough 401, Multi-Hit 200, Crit 401</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Light Heal</th><td class="c">Shoulder</td><td class="i">High-Speed Packet Access Buffer</td><td>Focus Pool 60, Multi-Hit 240, Crit 160</td></tr>
+<tr><td class="c">Legs</td><td class="i">Dynamic Precision Coat</td><td>Focus Pool 60, Multi-Hit 200, Intensity 401</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium Assault</th><td class="c">Shoulder</td><td class="i">Amplitude-Modulation Coil</td><td>Multi-Hit 240, Crit-Sev 562</td></tr>
+<tr><td class="c">Legs</td><td class="i">Wave-Generation Screen</td><td>Crit-Sev 200, Crit 301, Vigor 501</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium Heal</th><td class="c">Shoulder</td><td class="i">Frequency-Stability Coil</td><td>Crit-Sev 321, Crit 481</td></tr>
+<tr><td class="c">Legs</td><td class="i">Particle-Collision Screen</td><td>Multi-Hit 301, Crit-Sev 401, Intensity 301</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Medium Tank</th><td class="c">Shoulder</td><td class="i">Common Product Coil</td><td>Multi-Hit 321, Crit-Mit 240, Glance 240</td></tr>
+<tr><td class="c">Legs</td><td class="i">Full-Spectrum Absorption Screen</td><td>Strikethrough 200, Multi-Hit 401, Glance 401</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Heavy Assault</th><td class="c">Shoulder</td><td class="i">Full-Duplex Transmission Guards</td><td>Strikethrough 240, Multi-Hit 240, Vigor 321</td></tr>
+<tr><td class="c">Legs</td><td class="i">Low-Frequency Emission Plate</td><td>Crit-Sev 301, Crit 301, Vigor 401</td></tr>
+<tr><th scope="rowgroup" rowspan="2">Heavy Tank</th><td class="c">Shoulder</td><td class="i">Half-Duplex Reception Guards</td><td>Strikethrough 160, Multi-Hit 321, Crit-Mit 321</td></tr>
+<tr><td class="c">Legs</td><td class="i">High-Frequency Absorption Plate</td><td>Multi-Hit 250, Deflect 250, Glance 501</td></tr>
+</tbody></table></div>
+<h2>Shields</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Augmentor shields"><table class="bis"><thead><tr><th scope="col">Item</th><th scope="col">Stats</th><th scope="col">Effect</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Adaptive Transistor Field</th><td>Shield-Mit 62.5%, Shield-Reboot 5.13s, Shield-Regen 15%</td><td class="d">Transistor:
+When you land a direct heal while at 100% shields, drain [xx] shield and grant a [yy] absorb to the target for 5s.
+
+Can only occur every 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Siphoning Wave Field</th><td>Shield-Mit 81.25%, Shield-Reboot 5.13s, Shield-Regen 5%</td><td class="d">Energy Siphon:
+Your direct damage attacks have a 20% chance to deal [xx] technology damage to the target and heal your shields for the same amount.
+
+Can only occur every 1s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Supercharged Particle Field</th><td>Shield-Mit 25%, Shield-Reboot 2.69s, Shield-Regen 20%</td><td class="d">Supercharged:
+When you deal direct damage while at 100% shields, drain [xx] shield and deal an additional [yy] technology damage to the target.
+
+Can only occur every 5s.</td></tr>
+</tbody></table></div>
+<h2>Gadgets (HM only)</h2>
+<div class="wrap" tabindex="0" role="region" aria-label="Augmentor gadgets"><table class="bis"><thead><tr><th scope="col">Item</th><th scope="col">Effect</th></tr></thead><tbody>
+<tr><th scope="rowgroup" rowspan="1">Signal-Compression Catalyst</th><td class="d">Use: Domain of Intuition
+Creates a field that lasts 15s. While in the field your direct heals apply Enhanced Intuition.
+
+Enhanced Intuition:
+Increases Critical Hit Chance Rating by [xx] and Critical Severity Rating by [xx] for 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Static Rarefication Agent</th><td class="d">Use: Domain of Clout
+Creates a field that lasts 20s. While in the field your Assault Rating is increased by [xx].</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Dynamic Processing Catalyst</th><td class="d">Use: Alleviating Fallout
+Restores [xx] health and apply Restorative Conversion every 2s for 10s to the 5 most injured allies within 20m. The cooldown is reduced by 0.5s for each ally affected.
+
+Restorative Conversion:
+Converts 5% of incoming healing to shield healing for 5s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Quantum Reformation Agent</th><td class="d">Not listed in the original</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Prime-Consolidation Lens</th><td class="d">Use: Unstable Radioactive Barrier
+Applies 5 stacks of Unstable Radioactive Barrier, increasing Armor by [xx] per stack.
+
+Lose 1 stack every 2s for 10s.</td></tr>
+<tr><th scope="rowgroup" rowspan="1">Reactive Low-Pass Lens</th><td class="d">Use: Recursive Battery
+Applies Recursive Battery to you and up to 20 allies. Reduces the cooldown of Reactive Low-Pass Lens by 1s for each ally hit.
+
+Recursive Battery:
+Restores [xx] shield every 2s for 10s.</td></tr>
+</tbody></table></div>
+</main>
+<nav class="bottom" aria-label="Pages (bottom)"><ul><li><a href="index.html">Home</a></li><li><a href="builds.html">Builds</a></li><li><a href="bis.html" style="--c:#c9c9d1">BiS read me</a></li><li><a href="bis-where-to-farm.html" style="--c:#ffe599">Where to farm</a></li><li><a href="bis-loot-tables.html" style="--c:#f6b26b">Redmoon loot tables</a></li><li><a href="bis-light-assault.html" style="--c:#9fc5e8">Light Assault</a></li><li><a href="bis-light-heal.html" style="--c:#9fc5e8">Light Heal</a></li><li><a href="bis-medium-assault.html" style="--c:#b6d7a8">Medium Assault</a></li><li><a href="bis-medium-heal.html" style="--c:#b6d7a8">Medium Heal</a></li><li><a href="bis-medium-tank.html" style="--c:#b6d7a8">Medium Tank</a></li><li><a href="bis-heavy-tank.html" style="--c:#ea9999">Heavy Tank</a></li><li><a href="bis-heavy-assault.html" style="--c:#ea9999">Heavy Assault</a></li><li><a href="bis-prime-weapons.html" style="--c:#b9acdf">Prime Weapons</a></li><li><a href="bis-prime-light.html" style="--c:#b9acdf">Prime Light</a></li><li><a href="bis-prime-medium.html" style="--c:#b9acdf">Prime Medium</a></li><li><a href="bis-prime-heavy.html" style="--c:#b9acdf">Prime Heavy</a></li><li><a href="bis-prime-accessories.html" style="--c:#b9acdf">Prime Accessories</a></li><li><a href="bis-prime-shields-and-gadgets.html" style="--c:#b9acdf">Prime Shields and Gadgets</a></li><li><a href="bis-prime-augmentors.html" style="--c:#b9acdf" aria-current="page">Prime Augmentors</a></li></ul></nav>
+</body>
+</html>
